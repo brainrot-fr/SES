@@ -82,11 +82,35 @@ describe("decideRoute", () => {
       decideRoute({ ...baseInput, profile: approved }),
     ).toEqual({ kind: "allow" });
     expect(
-      decideRoute({ ...baseInput, profile: approved, group: "(admin)", adminGender: "female" }),
+      decideRoute({ ...baseInput, profile: approved, group: "(admin)", adminGender: "girl" }),
     ).toEqual({ kind: "allow" });
     expect(
       decideRoute({ ...baseInput, profile: approved, group: "(admin)" }),
     ).toEqual({ kind: "redirect", href: "/(app)/(tabs)" });
+    expect(
+      decideRoute({
+        ...baseInput,
+        profile: approved,
+        group: "(admin)",
+        screen: "reports",
+      }),
+    ).toEqual({ kind: "redirect", href: "/(app)/(tabs)" });
+    expect(
+      decideRoute({
+        ...baseInput,
+        profile: approved,
+        group: "(admin)",
+        adminGender: "unknown",
+      }),
+    ).toEqual({ kind: "redirect", href: "/(app)/(tabs)" });
+    expect(
+      decideRoute({
+        ...baseInput,
+        profile: { ...profile, verification_status: "pending" },
+        group: "(admin)",
+        adminGender: "girl",
+      }),
+    ).toEqual({ kind: "redirect", href: "/(verification)/waiting" });
   });
 
   it("sends incomplete profiles to the next onboarding step", () => {

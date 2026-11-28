@@ -211,7 +211,8 @@ async function resolveReport(
   adminGender: ProfileGender,
   body: JsonRecord,
 ) {
-  const { postId, action, reason } = body;
+  const { postId, reason } = body;
+  const action = body.resolution;
   if (!isUuid(postId)) return jsonResponse({ error: "Invalid postId" }, 400);
   if (!["dismiss", "remove_post", "ban_author"].includes(String(action))) {
     return jsonResponse({ error: "Invalid action" }, 400);

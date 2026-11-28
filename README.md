@@ -1,49 +1,48 @@
 # SES
 
-## Google sign-in
+SES is a React Native app built with [Expo](https://expo.dev), Expo Router, and TypeScript.
 
-In Supabase Auth URL Configuration, allow `https://ses-mvp.vercel.app/**` and
-`ses://auth-callback` as redirect URLs. In the Google OAuth client, use the
-Supabase project's `https://<project-ref>.supabase.co/auth/v1/callback` as its
-authorized redirect URI.
+## Get started
 
-## Android APK releases
+1. Install dependencies
 
-Add the GitHub repository secrets `VITE_SUPABASE_URL` and
-`VITE_SUPABASE_ANON_KEY`. Pushing any tag whose commit is on `main` builds a
-debug APK and attaches it to a GitHub Release.
+   ```bash
+   npm install
+   ```
 
-## Quran audio duration index
+2. Copy `.env.example` to `.env` and fill in the public Supabase and Cloudinary values.
 
-Run `npm run quran:audio-index` to download each listed reciter's ayah audio to
-the ignored `.cache/quran-audio/` directory and generate
-`public/quran-audio-durations.json`. The app continues to stream audio; the
-audio cache is never bundled. Run the index command before building or
-deploying when exact surah durations are required, because the generated JSON
-is intentionally ignored by Git. The indexer tries 64 kbps first, then the
-full standard MPEG bitrate ladder from 448 down to 8 kbps, retries transient
-downloads, and falls back when a bitrate is unavailable or serves invalid
-audio.
+3. Start the app
 
-## Islamic dates
+   ```bash
+   npx expo start
+   ```
 
-The dashboard requests Hijri dates from the public AlAdhan calendar API. A
-saved country of India, Pakistan, Bangladesh, or Afghanistan uses the date one
-day before Saudi Arabia; other countries and accounts without a country use
-the Saudi date.
+In the output, you'll find options to open the app in a
 
-## Supabase schema updates
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-Deploy the pending migrations under `supabase/migrations/` before releasing the
-account onboarding, gender-separated feeds, and social engagement features.
-They add account profile fields and policies, plus follows, views, shares, and
-reply-capable comments.
+You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Account deletion media cleanup
+### Other setup steps
 
-Set the `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, and
-`CLOUDINARY_API_SECRET` Supabase Edge Function secrets before deploying
-`delete-account`. These server-side credentials let the function remove the
-user's Cloudinary post media and profile avatar before deleting their Supabase
-account and associated rows. Do not expose the API key or secret as `VITE_`
-variables.
+- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
+- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
+- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+
+## Learn more
+
+To learn more about developing your project with Expo, look at the following resources:
+
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+
+## Join the community
+
+Join our community of developers creating universal apps.
+
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

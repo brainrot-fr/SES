@@ -1,22 +1,54 @@
-.env
-.idea
-.vscode
-.claude
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
 dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# macOS
+.DS_Store
+*.pem
+
+# Local environment files
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Existing project-specific exclusions
+.claude/
+.idea/
+.vscode/
+build/
+.cache/quran-audio/
 src/assets/nuqool/en
 .npm
-*.log
-build/
 dist-electron/
 release/
-node_modules/
 electron/
-scripts/
-!scripts/
-scripts/*
-!scripts/fetch-quran-text.mjs
-!scripts/index-quran-audio.mjs
-.cache/quran-audio/
 public/quran-audio-durations.json
 .impeccable
 .github/hooks

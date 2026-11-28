@@ -8,7 +8,8 @@
     "scheme": "ses",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "infoPlist": {}
     },
     "android": {
       "package": "app.vercel.sesmvp",
@@ -40,6 +41,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "0e650b91-51c1-4a9e-97fe-33194ced003e"
+      }
+    },
+    "owner": "sohbat-e-musaddiqeens-team"
   }
 }

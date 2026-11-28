@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ScrollView, StyleSheet, View } from "react-native";
-import { useRouter, type Href } from "expo-router";
+import { useLocalSearchParams, useRouter, type Href } from "expo-router";
 import { Button } from "../../components/ui/Button";
 import { Card } from "../../components/ui/Card";
 import { ConfirmDialog } from "../../components/ui/Dialog";
@@ -15,6 +15,7 @@ import type { OnboardingGender } from "../../features/profile/accountProfile";
 
 export default function GenderOnboardingScreen() {
   const router = useRouter();
+  const params = useLocalSearchParams<{ returnTo?: string }>();
   const { t } = useLang();
   const { showToast } = useToast();
   const { profile, saveGender } = useAccountProfile();
@@ -28,7 +29,11 @@ export default function GenderOnboardingScreen() {
     try {
       await saveGender(gender);
       setDialogOpen(false);
-      router.replace("/(onboarding)/confirmation" as Href);
+      router.replace(
+        (params.returnTo === "verification"
+          ? "/(verification)"
+          : "/(onboarding)/confirmation") as Href,
+      );
     } catch (error) {
       showToast(friendlyError(error, t, "accountSaveStepError"));
     } finally {

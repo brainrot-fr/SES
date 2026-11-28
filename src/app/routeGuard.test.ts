@@ -27,6 +27,26 @@ const baseInput: RouteGuardInput = {
 };
 
 describe("decideRoute", () => {
+  it.each([
+    ["unsubmitted", "index", { kind: "allow" }],
+    ["rejected", "index", { kind: "allow" }],
+    ["pending", "waiting", { kind: "allow" }],
+    ["banned", "banned", { kind: "allow" }],
+    ["approved", "index", { kind: "redirect", href: "/(app)/(tabs)" }],
+  ] as const)(
+    "maps %s members to the %s verification destination",
+    (verificationStatus, screen, expected) => {
+      expect(
+        decideRoute({
+          ...baseInput,
+          group: "(verification)",
+          screen,
+          profile: { ...profile, verification_status: verificationStatus },
+        }),
+      ).toEqual(expected);
+    },
+  );
+
   it("waits until language and authentication state are ready", () => {
     expect(decideRoute({ ...baseInput, authReady: false })).toEqual({ kind: "wait" });
   });
@@ -76,5 +96,24 @@ describe("decideRoute", () => {
         profile: { ...profile, onboarding_completed_at: null },
       }),
     ).toEqual({ kind: "redirect", href: "/(onboarding)/country" });
+  });
+
+  it("allows changing gender only when verification was rejected", () => {
+    expect(
+      decideRoute({
+        ...baseInput,
+        group: "(onboarding)",
+        screen: "gender",
+        profile: { ...profile, verification_status: "rejected" },
+      }),
+    ).toEqual({ kind: "allow" });
+    expect(
+      decideRoute({
+        ...baseInput,
+        group: "(onboarding)",
+        screen: "gender",
+        profile: { ...profile, verification_status: "pending" },
+      }),
+    ).toEqual({ kind: "redirect", href: "/(verification)/waiting" });
   });
 });

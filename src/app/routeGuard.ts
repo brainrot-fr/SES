@@ -68,6 +68,13 @@ export function decideRoute(input: RouteGuardInput): RouteDecision {
       ? { kind: "allow" }
       : { kind: "redirect", href: COUNTRY_ROUTE };
   }
+  if (
+    profile.verification_status === "rejected" &&
+    group === "(onboarding)" &&
+    screen === "gender"
+  ) {
+    return { kind: "allow" };
+  }
 
   switch (profile.verification_status) {
     case "pending":

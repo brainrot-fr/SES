@@ -201,6 +201,24 @@
   align-items: center;
 }
 
+.quran-reader-controls {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.quran-reader-controls__view-mode {
+  max-width: 100%;
+}
+
+.quran-reader-controls__translations {
+  flex-basis: 100%;
+  justify-content: center;
+}
+
 .quran-bismillah {
   margin: var(--space-2) 0 0;
   color: var(--primary);

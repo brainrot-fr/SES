@@ -265,8 +265,6 @@ export default {
   quranAyahLabel: "Ayah",
   quranSeek: "Playback position",
   quranPlaybackPosition: "{surahName}, ayah {current} of {total}",
-  quranReaderSettings: "Reader settings",
-  quranReaderSettingsDescription: "Adjust Quran reading and translation preferences.",
   quranPlayerDescription: "Listen to this surah and control playback.",
   quranRuku: "Ruku",
   quranSajdah: "Sajdah",

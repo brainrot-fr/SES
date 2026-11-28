@@ -263,8 +263,6 @@ export default {
   quranAyahLabel: "آیت",
   quranSeek: "پلے بیک کی پوزیشن",
   quranPlaybackPosition: "سورۃ {surahName}، آیت {current} از {total}",
-  quranReaderSettings: "مطالعے کی ترتیبات",
-  quranReaderSettingsDescription: "قرآن کے مطالعے اور ترجمے کی ترجیحات تبدیل کریں۔",
   quranPlayerDescription: "اس سورت کی تلاوت سنیں اور پلے بیک کنٹرول کریں۔",
   quranRuku: "رکوع",
   quranSajdah: "سجدہ",

@@ -69,7 +69,7 @@
 
 @font-face {
   font-family: 'QPCHafs';
-  src: url('./assets/fonts/QPC\ Hafs\ \(Official\ Uthmani\ script\ font\)\ -\ TTF.ttf') format('truetype');
+  src: url('./assets/fonts/uthmanic_hafs_ver12.otf') format('opentype');
   font-display: swap;
   unicode-range: U+0020, U+0028-U+0029, U+0030-U+0039, U+005B, U+005D, U+00A0,
     U+0600-U+06FF, U+200C-U+200F, U+25CC,

@@ -1,5 +1,6 @@
 import AppIcon from "@/components/icons/AppIcon";
 import { AyahEndMark } from "@/features/quran/ReadingView";
+import { removeReaderRoundedZeroMark } from "@/features/quran/quranReaderText";
 
 export default function AyahList({
   ayahs,
@@ -44,7 +45,7 @@ export default function AyahList({
                   }
                 }}
               >
-                {ayah.text}
+                {removeReaderRoundedZeroMark(ayah.text)}
                 <AyahEndMark number={ayah.numberInSurah} small />
               </p>
               <button

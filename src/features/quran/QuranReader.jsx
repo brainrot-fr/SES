@@ -12,7 +12,6 @@ import AyahList from "@/features/quran/AyahList";
 import PlayerBar from "@/features/quran/PlayerBar";
 import PlayerControlsSheet from "@/features/quran/PlayerControlsSheet";
 import QuranHeader from "@/features/quran/QuranHeader";
-import ReaderSettings from "@/features/quran/ReaderSettings";
 import ReadingView from "@/features/quran/ReadingView";
 import "@/features/quran/quran.css";
 
@@ -39,7 +38,6 @@ export default function QuranReader({ initialSurah, initialAyah, onNavigate }) {
   const [loadAttempt, setLoadAttempt] = useState(0);
   const [visibleCount, setVisibleCount] = useState(AYAH_BATCH_SIZE);
   const [playerOpen, setPlayerOpen] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
   const [seekFraction, setSeekFraction] = useState(0);
 
   const [viewMode, setViewMode] = useState(
@@ -274,12 +272,6 @@ export default function QuranReader({ initialSurah, initialAyah, onNavigate }) {
           <QuranHeader
             surah={surah}
             showBismillah={!NO_SEPARATE_BISMILLAH.includes(currentSurah)}
-            onOpenSettings={() => setSettingsOpen(true)}
-            settingsLabel={t("quranReaderSettings")}
-          />
-          <ReaderSettings
-            open={settingsOpen}
-            onOpenChange={setSettingsOpen}
             viewMode={viewMode}
             onViewModeChange={setViewMode}
             showTranslation={showTranslation}

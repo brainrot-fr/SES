@@ -17,9 +17,9 @@
   --font-body: 'Manrope', 'Readex Pro', sans-serif;
   --font-display: 'Manrope', 'Readex Pro', sans-serif;
   --font-page-title: 'Manrope', 'Readex Pro', sans-serif;
-  --font-hero: 'Cormorant Garamond', serif;
-  --font-arabic: 'QPCHafs', serif;
-  --font-nastaliq: 'Indopak', serif;
+  --font-hero: 'Sofia Pro', serif;
+  --font-arabic: 'QPCHafs';
+  --font-nastaliq: 'CG';
   --text-large: #182B2C;
   --text-small: #344748;
   --text-normal: var(--text-small);
@@ -177,7 +177,7 @@ html[data-theme="dark"] {
 }
 
 @font-face {
-  font-family: 'Cormorant Garamond';
+  font-family: 'CG';
   src: url('../assets/fonts/CormorantGaramond-Medium.ttf') format('truetype');
   font-style: normal;
   font-weight: 500;

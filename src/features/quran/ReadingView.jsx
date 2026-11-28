@@ -1,3 +1,5 @@
+import { removeReaderRoundedZeroMark } from "@/features/quran/quranReaderText";
+
 export function AyahEndMark({ number, small = false }) {
   const digits = String(number)
     .split("")
@@ -38,7 +40,7 @@ export default function ReadingView({ ayahs, getMarkers, isPlaying, activeAyahNu
             }}
             ref={(element) => { ayahRefs.current[ayah.numberInSurah] = element; }}
           >
-            {ayah.text}
+            {removeReaderRoundedZeroMark(ayah.text)}
             <AyahEndMark number={ayah.numberInSurah} />
             {(markers.isRukuEnd || markers.hasSajdah) && (
               <span className="quran-reading__markers" dir="ltr">

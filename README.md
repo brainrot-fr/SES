@@ -30,7 +30,9 @@ You can start developing by editing the files inside the **src/app** directory. 
 ### Other setup steps
 
 - To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
+- Run the focused unit tests with `npm test -- --runInBand`.
+- Supabase client configuration uses `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_ANON_KEY`; session data is persisted with AsyncStorage.
+- The app starts with language selection, then routes authenticated members through onboarding and verification-status guards.
 - Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
 
 ## Learn more

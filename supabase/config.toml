@@ -415,3 +415,9 @@ enabled = true
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":180,\"commaStyle\":\"trailing\"}"
 [functions.send-naql-push]
 verify_jwt = false
+
+[functions.verification-admin]
+verify_jwt = false
+
+[functions.cleanup-verification]
+verify_jwt = false

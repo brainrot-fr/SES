@@ -422,6 +422,9 @@ verify_jwt = false
 [functions.cloudinary-sign-upload]
 verify_jwt = false
 
+[functions.cloudinary-sign-delivery]
+verify_jwt = false
+
 [functions.delete-post-media]
 verify_jwt = false
 

@@ -8,3 +8,5 @@ RULES: legacy/ is the old Vite/Capacitor app and is read-only reference. Never e
 
 
 MEMBERSHIP MODEL: gender-separated community. profiles.onboarding_gender is 'female' or 'male'. Users only see content from approved members of their own gender. profiles.verification_status is one of unsubmitted, pending, approved, rejected, banned. Users submit an in-app camera photo of themselves holding paper with their name plus a server-issued code. Admins of the same gender review it (men review men, women review women). The photo is deleted after the decision. Only reports and bans exist as other moderation tools; there is no vouching, phone verification or volunteer review.
+
+- Never run git reset, git clean, git checkout -- ., git rebase, git push --force, or delete branches. Only add commits.

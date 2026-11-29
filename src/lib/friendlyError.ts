@@ -7,6 +7,19 @@ export function friendlyError(
   t: ErrorTranslator,
   fallbackKey: keyof typeof en = "errorGeneric",
 ): string {
+  const status =
+    typeof error === "object" && error !== null && "status" in error
+      ? Number(error.status)
+      : typeof error === "object" &&
+          error !== null &&
+          "context" in error &&
+          typeof error.context === "object" &&
+          error.context !== null &&
+          "status" in error.context
+        ? Number(error.context.status)
+        : undefined;
+  if (status === 429) return t("mediaRateLimited");
+
   const message =
     typeof error === "object" && error !== null && "message" in error
       ? String(error.message || "")

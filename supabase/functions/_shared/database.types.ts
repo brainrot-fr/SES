@@ -12,6 +12,20 @@ export type Database = {
         { user_id: string; gender: "female" | "male" | null; created_at: string },
         { user_id: string; gender?: "female" | "male" | null; created_at?: string }
       >;
+      media_upload_log: Table<
+        {
+          id: string;
+          user_id: string;
+          resource_type: "image" | "video";
+          created_at: string;
+        },
+        {
+          id?: string;
+          user_id: string;
+          resource_type: "image" | "video";
+          created_at?: string;
+        }
+      >;
       moderation_actions: Table<
         {
           id: string;

@@ -419,5 +419,11 @@ verify_jwt = false
 [functions.verification-admin]
 verify_jwt = false
 
+[functions.cloudinary-sign-upload]
+verify_jwt = false
+
+[functions.delete-post-media]
+verify_jwt = false
+
 [functions.cleanup-verification]
 verify_jwt = false

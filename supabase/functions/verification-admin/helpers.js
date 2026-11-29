@@ -9,12 +9,6 @@ export function isAllowedVerificationReason(reason) {
   return typeof reason === "string" && VERIFICATION_REASONS.has(reason);
 }
 
-export function profileGenderForAdmin(adminGender) {
-  if (adminGender === "girl") return "female";
-  if (adminGender === "boy") return "male";
-  return null;
-}
-
 export function groupReportsByPost(reports, posts) {
   const postsById = new Map(posts.map((post) => [post.id, post]));
   const groups = new Map();

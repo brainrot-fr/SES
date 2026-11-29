@@ -3,11 +3,7 @@ import {
   destroyCloudinaryAsset,
   getCloudinaryAssetFromUrl,
 } from "../delete-account/cloudinary.js";
-import {
-  groupReportsByPost,
-  isAllowedVerificationReason,
-  profileGenderForAdmin,
-} from "./helpers.js";
+import { groupReportsByPost, isAllowedVerificationReason } from "./helpers.js";
 import type { Database } from "../_shared/database.types.ts";
 
 const corsHeaders = {
@@ -341,10 +337,10 @@ Deno.serve(async (request) => {
     .eq("user_id", user.id)
     .maybeSingle();
   if (adminError) return jsonResponse({ error: "Could not authorize administrator" }, 500);
-  const profileGender: ProfileGender | null = profileGenderForAdmin(admin?.gender);
-  if (!admin || !profileGender) {
+  if (!admin || (admin.gender !== "female" && admin.gender !== "male")) {
     return jsonResponse({ error: "Forbidden" }, 403);
   }
+  const profileGender: ProfileGender = admin.gender;
 
   let body: unknown;
   try {

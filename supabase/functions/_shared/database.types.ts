@@ -9,8 +9,8 @@ export type Database = {
   public: {
     Tables: {
       admins: Table<
-        { user_id: string; gender: "girl" | "boy" | null; created_at: string },
-        { user_id: string; gender?: "girl" | "boy" | null; created_at?: string }
+        { user_id: string; gender: "female" | "male" | null; created_at: string },
+        { user_id: string; gender?: "female" | "male" | null; created_at?: string }
       >;
       moderation_actions: Table<
         {

@@ -82,7 +82,7 @@ describe("decideRoute", () => {
       decideRoute({ ...baseInput, profile: approved }),
     ).toEqual({ kind: "allow" });
     expect(
-      decideRoute({ ...baseInput, profile: approved, group: "(admin)", adminGender: "girl" }),
+      decideRoute({ ...baseInput, profile: approved, group: "(admin)", adminGender: "female" }),
     ).toEqual({ kind: "allow" });
     expect(
       decideRoute({ ...baseInput, profile: approved, group: "(admin)" }),
@@ -108,7 +108,7 @@ describe("decideRoute", () => {
         ...baseInput,
         profile: { ...profile, verification_status: "pending" },
         group: "(admin)",
-        adminGender: "girl",
+        adminGender: "female",
       }),
     ).toEqual({ kind: "redirect", href: "/(verification)/waiting" });
   });

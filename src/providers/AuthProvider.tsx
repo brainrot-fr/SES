@@ -41,7 +41,7 @@ type AuthContextValue = {
 
 type AdminState = {
   userId: string;
-  gender: "girl" | "boy" | null;
+  gender: "female" | "male" | null;
   loading: boolean;
   error: unknown | null;
 };
@@ -112,7 +112,7 @@ export function AuthProvider({ children }: React.PropsWithChildren) {
         if (active) {
           setAdminState({
             userId: profileUserId,
-            gender: data === "girl" || data === "boy" ? data : null,
+            gender: data === "female" || data === "male" ? data : null,
             loading: false,
             error: null,
           });

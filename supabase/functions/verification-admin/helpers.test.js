@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import {
   groupReportsByPost,
   isAllowedVerificationReason,
-  profileGenderForAdmin,
 } from "./helpers.js";
 
 test("accepts only configured verification rejection reasons", () => {
@@ -11,12 +10,6 @@ test("accepts only configured verification rejection reasons", () => {
   assert.equal(isAllowedVerificationReason("other"), true);
   assert.equal(isAllowedVerificationReason("spam"), false);
   assert.equal(isAllowedVerificationReason(null), false);
-});
-
-test("maps admin genders to profile genders", () => {
-  assert.equal(profileGenderForAdmin("girl"), "female");
-  assert.equal(profileGenderForAdmin("boy"), "male");
-  assert.equal(profileGenderForAdmin(null), null);
 });
 
 test("groups reports by post with their reasons and post content", () => {

@@ -95,7 +95,7 @@ export function decideRoute(input: RouteGuardInput): RouteDecision {
             toastKey: "adminCheckError",
           };
         }
-        return input.adminGender === "girl" || input.adminGender === "boy"
+        return input.adminGender === "female" || input.adminGender === "male"
           ? { kind: "allow" }
           : { kind: "redirect", href: APP_ROUTE };
       }

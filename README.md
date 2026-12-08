@@ -13,6 +13,31 @@ Add the GitHub repository secrets `VITE_SUPABASE_URL` and
 `VITE_SUPABASE_ANON_KEY`. Pushing any tag whose commit is on `main` builds a
 debug APK and attaches it to a GitHub Release.
 
+## iOS app
+
+The iOS project lives in `ios/` (Capacitor 8, Swift Package Manager). On a Mac
+with Xcode 26:
+
+```sh
+npm ci && npm run build && npx cap sync ios
+npx cap open ios   # or: npx cap run ios
+```
+
+Push notifications go through Firebase Cloud Messaging, like Android: the app
+hands its APNs token to the Firebase SDK and registers the resulting FCM token,
+so `send-naql-push` needs no iOS-specific path. To turn it on:
+
+1. In the Apple Developer portal, enable Push Notifications for
+   `app.vercel.sesmvp` and create an APNs auth key (.p8).
+2. In the Firebase console, add an iOS app with bundle ID `app.vercel.sesmvp`,
+   upload the APNs key under Cloud Messaging, and download
+   `GoogleService-Info.plist` to `ios/App/App/` (it is git-ignored, like
+   `google-services.json`).
+3. Set your signing team in Xcode. Push needs a real device; the simulator
+   build runs without the plist and simply skips Firebase.
+
+Pull requests that touch `ios/` build the simulator app in CI.
+
 ## Quran audio duration index
 
 Run `npm run quran:audio-index` to download each listed reciter's ayah audio to

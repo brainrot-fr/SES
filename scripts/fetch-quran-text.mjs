@@ -3,7 +3,8 @@
  *
  * Run locally with: node scripts/fetch-quran-text.mjs
  *
- * Refreshes only ayah text from Al Quran Cloud in src/data/quran.json.
+ * Refreshes only ayah text from Al Quran Cloud in src/data/quran/*.json
+ * (one file per surah).
  * Existing surah metadata and the data shape are retained verbatim.
  * Audio is NOT touched by this script; it stays streamed live from the
  * CDN, unchanged.
@@ -12,14 +13,9 @@
  * the bundled text from the source.
  */
 
-import { readFile, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { QURAN_SURAH_TOTAL, QURAN_TEXT_DIR, readSurah, writeSurah } from './quranTextFiles.mjs';
 
 const API_BASE = 'https://api.alquran.cloud/v1';
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const OUT_DIR = join(__dirname, '..', 'src', 'data');
-const OUT_FILE = join(OUT_DIR, 'quran.json');
 
 async function fetchJson(path) {
   const res = await fetch(`${API_BASE}${path}`);
@@ -33,15 +29,10 @@ async function fetchJson(path) {
 }
 
 async function main() {
-  const quranData = JSON.parse(await readFile(OUT_FILE, 'utf-8'));
-  if (!Array.isArray(quranData.surahList) || !quranData.surahs) {
-    throw new Error(`${OUT_FILE} does not have the expected Quran data shape`);
-  }
-
-  for (let n = 1; n <= 114; n++) {
-    console.log(`Fetching surah ${n}/114...`);
+  for (let n = 1; n <= QURAN_SURAH_TOTAL; n++) {
+    console.log(`Fetching surah ${n}/${QURAN_SURAH_TOTAL}...`);
     const raw = await fetchJson(`/surah/${n}/quran-uthmani`);
-    const existing = quranData.surahs[n];
+    const existing = await readSurah(n);
     if (
       !existing
       || raw.number !== n
@@ -51,7 +42,7 @@ async function main() {
       throw new Error(`Surah ${n} does not match the existing Quran data`);
     }
 
-    quranData.surahs[n] = {
+    await writeSurah({
       ...existing,
       ayahs: existing.ayahs.map((ayah, index) => {
         const sourceAyah = raw.ayahs[index];
@@ -63,13 +54,12 @@ async function main() {
         }
         return { ...ayah, text: sourceAyah.text };
       }),
-    };
+    });
     // Be polite to the free API between requests.
     await new Promise((r) => setTimeout(r, 150));
   }
 
-  await writeFile(OUT_FILE, JSON.stringify(quranData, null, 4), 'utf-8');
-  console.log(`Done. Wrote ${OUT_FILE}`);
+  console.log(`Done. Updated ${QURAN_TEXT_DIR}`);
 }
 
 main().catch((err) => {

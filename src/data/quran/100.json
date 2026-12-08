@@ -1,0 +1,87 @@
+{
+    "number": 100,
+    "name": "سُورَةُ العَادِيَاتِ",
+    "englishName": "Al-Aadiyaat",
+    "englishNameTranslation": "The Chargers",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 11,
+    "ayahs": [
+        {
+            "number": 6147,
+            "numberInSurah": 1,
+            "ruku": 542,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَٰدِيَٰتِ ضَبْحًۭا"
+        },
+        {
+            "number": 6148,
+            "numberInSurah": 2,
+            "ruku": 542,
+            "sajda": false,
+            "text": "فَٱلْمُورِيَٰتِ قَدْحًۭا"
+        },
+        {
+            "number": 6149,
+            "numberInSurah": 3,
+            "ruku": 542,
+            "sajda": false,
+            "text": "فَٱلْمُغِيرَٰتِ صُبْحًۭا"
+        },
+        {
+            "number": 6150,
+            "numberInSurah": 4,
+            "ruku": 542,
+            "sajda": false,
+            "text": "فَأَثَرْنَ بِهِۦ نَقْعًۭا"
+        },
+        {
+            "number": 6151,
+            "numberInSurah": 5,
+            "ruku": 542,
+            "sajda": false,
+            "text": "فَوَسَطْنَ بِهِۦ جَمْعًا"
+        },
+        {
+            "number": 6152,
+            "numberInSurah": 6,
+            "ruku": 542,
+            "sajda": false,
+            "text": "إِنَّ ٱلْإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٌۭ"
+        },
+        {
+            "number": 6153,
+            "numberInSurah": 7,
+            "ruku": 542,
+            "sajda": false,
+            "text": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌۭ"
+        },
+        {
+            "number": 6154,
+            "numberInSurah": 8,
+            "ruku": 542,
+            "sajda": false,
+            "text": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ"
+        },
+        {
+            "number": 6155,
+            "numberInSurah": 9,
+            "ruku": 542,
+            "sajda": false,
+            "text": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ"
+        },
+        {
+            "number": 6156,
+            "numberInSurah": 10,
+            "ruku": 542,
+            "sajda": false,
+            "text": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ"
+        },
+        {
+            "number": 6157,
+            "numberInSurah": 11,
+            "ruku": 542,
+            "sajda": false,
+            "text": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍۢ لَّخَبِيرٌۢ"
+        }
+    ]
+}

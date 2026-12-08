@@ -1,0 +1,45 @@
+{
+    "number": 113,
+    "name": "سُورَةُ الفَلَقِ",
+    "englishName": "Al-Falaq",
+    "englishNameTranslation": "The Dawn",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 5,
+    "ayahs": [
+        {
+            "number": 6226,
+            "numberInSurah": 1,
+            "ruku": 555,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+        },
+        {
+            "number": 6227,
+            "numberInSurah": 2,
+            "ruku": 555,
+            "sajda": false,
+            "text": "مِن شَرِّ مَا خَلَقَ"
+        },
+        {
+            "number": 6228,
+            "numberInSurah": 3,
+            "ruku": 555,
+            "sajda": false,
+            "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+        },
+        {
+            "number": 6229,
+            "numberInSurah": 4,
+            "ruku": 555,
+            "sajda": false,
+            "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ"
+        },
+        {
+            "number": 6230,
+            "numberInSurah": 5,
+            "ruku": 555,
+            "sajda": false,
+            "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+        }
+    ]
+}

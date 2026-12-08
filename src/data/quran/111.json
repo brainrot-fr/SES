@@ -1,0 +1,45 @@
+{
+    "number": 111,
+    "name": "سُورَةُ المَسَدِ",
+    "englishName": "Al-Masad",
+    "englishNameTranslation": "The Palm Fibre",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 5,
+    "ayahs": [
+        {
+            "number": 6217,
+            "numberInSurah": 1,
+            "ruku": 553,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ"
+        },
+        {
+            "number": 6218,
+            "numberInSurah": 2,
+            "ruku": 553,
+            "sajda": false,
+            "text": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ"
+        },
+        {
+            "number": 6219,
+            "numberInSurah": 3,
+            "ruku": 553,
+            "sajda": false,
+            "text": "سَيَصْلَىٰ نَارًۭا ذَاتَ لَهَبٍۢ"
+        },
+        {
+            "number": 6220,
+            "numberInSurah": 4,
+            "ruku": 553,
+            "sajda": false,
+            "text": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ"
+        },
+        {
+            "number": 6221,
+            "numberInSurah": 5,
+            "ruku": 553,
+            "sajda": false,
+            "text": "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ"
+        }
+    ]
+}

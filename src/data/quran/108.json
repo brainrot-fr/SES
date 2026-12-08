@@ -1,0 +1,31 @@
+{
+    "number": 108,
+    "name": "سُورَةُ الكَوۡثَرِ",
+    "englishName": "Al-Kawthar",
+    "englishNameTranslation": "Abundance",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 3,
+    "ayahs": [
+        {
+            "number": 6205,
+            "numberInSurah": 1,
+            "ruku": 550,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ"
+        },
+        {
+            "number": 6206,
+            "numberInSurah": 2,
+            "ruku": 550,
+            "sajda": false,
+            "text": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ"
+        },
+        {
+            "number": 6207,
+            "numberInSurah": 3,
+            "ruku": 550,
+            "sajda": false,
+            "text": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ"
+        }
+    ]
+}

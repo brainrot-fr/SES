@@ -16,6 +16,7 @@ import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { RECITERS } from '../src/features/quran/quranReciters.js';
+import { readAllSurahs } from './quranTextFiles.mjs';
 
 const AUDIO_CDN = 'https://cdn.islamic.network/quran/audio';
 const AUDIO_BITRATES = [
@@ -26,7 +27,6 @@ const MAX_RETRIES = 4;
 const DEFAULT_CONCURRENCY = 6;
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = dirname(SCRIPT_DIR);
-const DATA_FILE = join(ROOT_DIR, 'src', 'data', 'quran.json');
 const CACHE_DIR = join(ROOT_DIR, '.cache', 'quran-audio');
 const OUTPUT_FILE = join(ROOT_DIR, 'public', 'quran-audio-durations.json');
 
@@ -282,8 +282,7 @@ async function main() {
     return;
   }
 
-  const quranData = JSON.parse(await readFile(DATA_FILE, 'utf8'));
-  const surahs = Object.values(quranData.surahs);
+  const surahs = await readAllSurahs();
   const ayahs = surahs.flatMap((surah) =>
     surah.ayahs.map((ayah) => ({ ...ayah, surahNumber: surah.number })),
   );

@@ -1,0 +1,87 @@
+{
+    "number": 93,
+    "name": "سُورَةُ الضُّحَىٰ",
+    "englishName": "Ad-Dhuhaa",
+    "englishNameTranslation": "The Morning Hours",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 11,
+    "ayahs": [
+        {
+            "number": 6080,
+            "numberInSurah": 1,
+            "ruku": 535,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ"
+        },
+        {
+            "number": 6081,
+            "numberInSurah": 2,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَٱلَّيْلِ إِذَا سَجَىٰ"
+        },
+        {
+            "number": 6082,
+            "numberInSurah": 3,
+            "ruku": 535,
+            "sajda": false,
+            "text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ"
+        },
+        {
+            "number": 6083,
+            "numberInSurah": 4,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ"
+        },
+        {
+            "number": 6084,
+            "numberInSurah": 5,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ"
+        },
+        {
+            "number": 6085,
+            "numberInSurah": 6,
+            "ruku": 535,
+            "sajda": false,
+            "text": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ"
+        },
+        {
+            "number": 6086,
+            "numberInSurah": 7,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ"
+        },
+        {
+            "number": 6087,
+            "numberInSurah": 8,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ"
+        },
+        {
+            "number": 6088,
+            "numberInSurah": 9,
+            "ruku": 535,
+            "sajda": false,
+            "text": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ"
+        },
+        {
+            "number": 6089,
+            "numberInSurah": 10,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ"
+        },
+        {
+            "number": 6090,
+            "numberInSurah": 11,
+            "ruku": 535,
+            "sajda": false,
+            "text": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ"
+        }
+    ]
+}

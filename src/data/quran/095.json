@@ -1,0 +1,66 @@
+{
+    "number": 95,
+    "name": "سُورَةُ التِّينِ",
+    "englishName": "At-Tin",
+    "englishNameTranslation": "The Fig",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 8,
+    "ayahs": [
+        {
+            "number": 6099,
+            "numberInSurah": 1,
+            "ruku": 537,
+            "sajda": false,
+            "text": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلتِّينِ وَٱلزَّيْتُونِ"
+        },
+        {
+            "number": 6100,
+            "numberInSurah": 2,
+            "ruku": 537,
+            "sajda": false,
+            "text": "وَطُورِ سِينِينَ"
+        },
+        {
+            "number": 6101,
+            "numberInSurah": 3,
+            "ruku": 537,
+            "sajda": false,
+            "text": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ"
+        },
+        {
+            "number": 6102,
+            "numberInSurah": 4,
+            "ruku": 537,
+            "sajda": false,
+            "text": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ"
+        },
+        {
+            "number": 6103,
+            "numberInSurah": 5,
+            "ruku": 537,
+            "sajda": false,
+            "text": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ"
+        },
+        {
+            "number": 6104,
+            "numberInSurah": 6,
+            "ruku": 537,
+            "sajda": false,
+            "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۢ"
+        },
+        {
+            "number": 6105,
+            "numberInSurah": 7,
+            "ruku": 537,
+            "sajda": false,
+            "text": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ"
+        },
+        {
+            "number": 6106,
+            "numberInSurah": 8,
+            "ruku": 537,
+            "sajda": false,
+            "text": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ"
+        }
+    ]
+}

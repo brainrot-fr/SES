@@ -1,0 +1,262 @@
+{
+    "number": 83,
+    "name": "سُورَةُ المُطَفِّفِينَ",
+    "englishName": "Al-Mutaffifin",
+    "englishNameTranslation": "Defrauding",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 36,
+    "ayahs": [
+        {
+            "number": 5849,
+            "numberInSurah": 1,
+            "ruku": 525,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَيْلٌۭ لِّلْمُطَفِّفِينَ"
+        },
+        {
+            "number": 5850,
+            "numberInSurah": 2,
+            "ruku": 525,
+            "sajda": false,
+            "text": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ"
+        },
+        {
+            "number": 5851,
+            "numberInSurah": 3,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ"
+        },
+        {
+            "number": 5852,
+            "numberInSurah": 4,
+            "ruku": 525,
+            "sajda": false,
+            "text": "أَلَا يَظُنُّ أُو۟لَٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ"
+        },
+        {
+            "number": 5853,
+            "numberInSurah": 5,
+            "ruku": 525,
+            "sajda": false,
+            "text": "لِيَوْمٍ عَظِيمٍۢ"
+        },
+        {
+            "number": 5854,
+            "numberInSurah": 6,
+            "ruku": 525,
+            "sajda": false,
+            "text": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ"
+        },
+        {
+            "number": 5855,
+            "numberInSurah": 7,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كَلَّآ إِنَّ كِتَٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍۢ"
+        },
+        {
+            "number": 5856,
+            "numberInSurah": 8,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌۭ"
+        },
+        {
+            "number": 5857,
+            "numberInSurah": 9,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كِتَٰبٌۭ مَّرْقُومٌۭ"
+        },
+        {
+            "number": 5858,
+            "numberInSurah": 10,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ"
+        },
+        {
+            "number": 5859,
+            "numberInSurah": 11,
+            "ruku": 525,
+            "sajda": false,
+            "text": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ"
+        },
+        {
+            "number": 5860,
+            "numberInSurah": 12,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ"
+        },
+        {
+            "number": 5861,
+            "numberInSurah": 13,
+            "ruku": 525,
+            "sajda": false,
+            "text": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ"
+        },
+        {
+            "number": 5862,
+            "numberInSurah": 14,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ"
+        },
+        {
+            "number": 5863,
+            "numberInSurah": 15,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍۢ لَّمَحْجُوبُونَ"
+        },
+        {
+            "number": 5864,
+            "numberInSurah": 16,
+            "ruku": 525,
+            "sajda": false,
+            "text": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ"
+        },
+        {
+            "number": 5865,
+            "numberInSurah": 17,
+            "ruku": 525,
+            "sajda": false,
+            "text": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ"
+        },
+        {
+            "number": 5866,
+            "numberInSurah": 18,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كَلَّآ إِنَّ كِتَٰبَ ٱلْأَبْرَارِ لَفِى عِلِّيِّينَ"
+        },
+        {
+            "number": 5867,
+            "numberInSurah": 19,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ"
+        },
+        {
+            "number": 5868,
+            "numberInSurah": 20,
+            "ruku": 525,
+            "sajda": false,
+            "text": "كِتَٰبٌۭ مَّرْقُومٌۭ"
+        },
+        {
+            "number": 5869,
+            "numberInSurah": 21,
+            "ruku": 525,
+            "sajda": false,
+            "text": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ"
+        },
+        {
+            "number": 5870,
+            "numberInSurah": 22,
+            "ruku": 525,
+            "sajda": false,
+            "text": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ"
+        },
+        {
+            "number": 5871,
+            "numberInSurah": 23,
+            "ruku": 525,
+            "sajda": false,
+            "text": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ"
+        },
+        {
+            "number": 5872,
+            "numberInSurah": 24,
+            "ruku": 525,
+            "sajda": false,
+            "text": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ"
+        },
+        {
+            "number": 5873,
+            "numberInSurah": 25,
+            "ruku": 525,
+            "sajda": false,
+            "text": "يُسْقَوْنَ مِن رَّحِيقٍۢ مَّخْتُومٍ"
+        },
+        {
+            "number": 5874,
+            "numberInSurah": 26,
+            "ruku": 525,
+            "sajda": false,
+            "text": "خِتَٰمُهُۥ مِسْكٌۭ ۚ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ"
+        },
+        {
+            "number": 5875,
+            "numberInSurah": 27,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ"
+        },
+        {
+            "number": 5876,
+            "numberInSurah": 28,
+            "ruku": 525,
+            "sajda": false,
+            "text": "عَيْنًۭا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ"
+        },
+        {
+            "number": 5877,
+            "numberInSurah": 29,
+            "ruku": 525,
+            "sajda": false,
+            "text": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ"
+        },
+        {
+            "number": 5878,
+            "numberInSurah": 30,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ"
+        },
+        {
+            "number": 5879,
+            "numberInSurah": 31,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ ٱنقَلَبُوا۟ فَكِهِينَ"
+        },
+        {
+            "number": 5880,
+            "numberInSurah": 32,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ"
+        },
+        {
+            "number": 5881,
+            "numberInSurah": 33,
+            "ruku": 525,
+            "sajda": false,
+            "text": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ"
+        },
+        {
+            "number": 5882,
+            "numberInSurah": 34,
+            "ruku": 525,
+            "sajda": false,
+            "text": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟ مِنَ ٱلْكُفَّارِ يَضْحَكُونَ"
+        },
+        {
+            "number": 5883,
+            "numberInSurah": 35,
+            "ruku": 525,
+            "sajda": false,
+            "text": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ"
+        },
+        {
+            "number": 5884,
+            "numberInSurah": 36,
+            "ruku": 525,
+            "sajda": false,
+            "text": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ"
+        }
+    ]
+}

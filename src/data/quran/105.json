@@ -1,0 +1,45 @@
+{
+    "number": 105,
+    "name": "سُورَةُ الفِيلِ",
+    "englishName": "Al-Fil",
+    "englishNameTranslation": "The Elephant",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 5,
+    "ayahs": [
+        {
+            "number": 6189,
+            "numberInSurah": 1,
+            "ruku": 547,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ"
+        },
+        {
+            "number": 6190,
+            "numberInSurah": 2,
+            "ruku": 547,
+            "sajda": false,
+            "text": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍۢ"
+        },
+        {
+            "number": 6191,
+            "numberInSurah": 3,
+            "ruku": 547,
+            "sajda": false,
+            "text": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ"
+        },
+        {
+            "number": 6192,
+            "numberInSurah": 4,
+            "ruku": 547,
+            "sajda": false,
+            "text": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ"
+        },
+        {
+            "number": 6193,
+            "numberInSurah": 5,
+            "ruku": 547,
+            "sajda": false,
+            "text": "فَجَعَلَهُمْ كَعَصْفٍۢ مَّأْكُولٍۭ"
+        }
+    ]
+}

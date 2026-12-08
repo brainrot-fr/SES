@@ -1,0 +1,192 @@
+{
+    "number": 88,
+    "name": "سُورَةُ الغَاشِيَةِ",
+    "englishName": "Al-Ghaashiya",
+    "englishNameTranslation": "The Overwhelming",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 26,
+    "ayahs": [
+        {
+            "number": 5968,
+            "numberInSurah": 1,
+            "ruku": 530,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ"
+        },
+        {
+            "number": 5969,
+            "numberInSurah": 2,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وُجُوهٌۭ يَوْمَئِذٍ خَٰشِعَةٌ"
+        },
+        {
+            "number": 5970,
+            "numberInSurah": 3,
+            "ruku": 530,
+            "sajda": false,
+            "text": "عَامِلَةٌۭ نَّاصِبَةٌۭ"
+        },
+        {
+            "number": 5971,
+            "numberInSurah": 4,
+            "ruku": 530,
+            "sajda": false,
+            "text": "تَصْلَىٰ نَارًا حَامِيَةًۭ"
+        },
+        {
+            "number": 5972,
+            "numberInSurah": 5,
+            "ruku": 530,
+            "sajda": false,
+            "text": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍۢ"
+        },
+        {
+            "number": 5973,
+            "numberInSurah": 6,
+            "ruku": 530,
+            "sajda": false,
+            "text": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍۢ"
+        },
+        {
+            "number": 5974,
+            "numberInSurah": 7,
+            "ruku": 530,
+            "sajda": false,
+            "text": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍۢ"
+        },
+        {
+            "number": 5975,
+            "numberInSurah": 8,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وُجُوهٌۭ يَوْمَئِذٍۢ نَّاعِمَةٌۭ"
+        },
+        {
+            "number": 5976,
+            "numberInSurah": 9,
+            "ruku": 530,
+            "sajda": false,
+            "text": "لِّسَعْيِهَا رَاضِيَةٌۭ"
+        },
+        {
+            "number": 5977,
+            "numberInSurah": 10,
+            "ruku": 530,
+            "sajda": false,
+            "text": "فِى جَنَّةٍ عَالِيَةٍۢ"
+        },
+        {
+            "number": 5978,
+            "numberInSurah": 11,
+            "ruku": 530,
+            "sajda": false,
+            "text": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةًۭ"
+        },
+        {
+            "number": 5979,
+            "numberInSurah": 12,
+            "ruku": 530,
+            "sajda": false,
+            "text": "فِيهَا عَيْنٌۭ جَارِيَةٌۭ"
+        },
+        {
+            "number": 5980,
+            "numberInSurah": 13,
+            "ruku": 530,
+            "sajda": false,
+            "text": "فِيهَا سُرُرٌۭ مَّرْفُوعَةٌۭ"
+        },
+        {
+            "number": 5981,
+            "numberInSurah": 14,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَأَكْوَابٌۭ مَّوْضُوعَةٌۭ"
+        },
+        {
+            "number": 5982,
+            "numberInSurah": 15,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَنَمَارِقُ مَصْفُوفَةٌۭ"
+        },
+        {
+            "number": 5983,
+            "numberInSurah": 16,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَزَرَابِىُّ مَبْثُوثَةٌ"
+        },
+        {
+            "number": 5984,
+            "numberInSurah": 17,
+            "ruku": 530,
+            "sajda": false,
+            "text": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ"
+        },
+        {
+            "number": 5985,
+            "numberInSurah": 18,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ"
+        },
+        {
+            "number": 5986,
+            "numberInSurah": 19,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ"
+        },
+        {
+            "number": 5987,
+            "numberInSurah": 20,
+            "ruku": 530,
+            "sajda": false,
+            "text": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ"
+        },
+        {
+            "number": 5988,
+            "numberInSurah": 21,
+            "ruku": 530,
+            "sajda": false,
+            "text": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌۭ"
+        },
+        {
+            "number": 5989,
+            "numberInSurah": 22,
+            "ruku": 530,
+            "sajda": false,
+            "text": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ"
+        },
+        {
+            "number": 5990,
+            "numberInSurah": 23,
+            "ruku": 530,
+            "sajda": false,
+            "text": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ"
+        },
+        {
+            "number": 5991,
+            "numberInSurah": 24,
+            "ruku": 530,
+            "sajda": false,
+            "text": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ"
+        },
+        {
+            "number": 5992,
+            "numberInSurah": 25,
+            "ruku": 530,
+            "sajda": false,
+            "text": "إِنَّ إِلَيْنَآ إِيَابَهُمْ"
+        },
+        {
+            "number": 5993,
+            "numberInSurah": 26,
+            "ruku": 530,
+            "sajda": false,
+            "text": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم"
+        }
+    ]
+}

@@ -1,0 +1,115 @@
+{
+    "number": 91,
+    "name": "سُورَةُ الشَّمۡسِ",
+    "englishName": "Ash-Shams",
+    "englishNameTranslation": "The Sun",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 15,
+    "ayahs": [
+        {
+            "number": 6044,
+            "numberInSurah": 1,
+            "ruku": 533,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلشَّمْسِ وَضُحَىٰهَا"
+        },
+        {
+            "number": 6045,
+            "numberInSurah": 2,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَٱلْقَمَرِ إِذَا تَلَىٰهَا"
+        },
+        {
+            "number": 6046,
+            "numberInSurah": 3,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا"
+        },
+        {
+            "number": 6047,
+            "numberInSurah": 4,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَٱلَّيْلِ إِذَا يَغْشَىٰهَا"
+        },
+        {
+            "number": 6048,
+            "numberInSurah": 5,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا"
+        },
+        {
+            "number": 6049,
+            "numberInSurah": 6,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا"
+        },
+        {
+            "number": 6050,
+            "numberInSurah": 7,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَنَفْسٍۢ وَمَا سَوَّىٰهَا"
+        },
+        {
+            "number": 6051,
+            "numberInSurah": 8,
+            "ruku": 533,
+            "sajda": false,
+            "text": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا"
+        },
+        {
+            "number": 6052,
+            "numberInSurah": 9,
+            "ruku": 533,
+            "sajda": false,
+            "text": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا"
+        },
+        {
+            "number": 6053,
+            "numberInSurah": 10,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَقَدْ خَابَ مَن دَسَّىٰهَا"
+        },
+        {
+            "number": 6054,
+            "numberInSurah": 11,
+            "ruku": 533,
+            "sajda": false,
+            "text": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ"
+        },
+        {
+            "number": 6055,
+            "numberInSurah": 12,
+            "ruku": 533,
+            "sajda": false,
+            "text": "إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا"
+        },
+        {
+            "number": 6056,
+            "numberInSurah": 13,
+            "ruku": 533,
+            "sajda": false,
+            "text": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا"
+        },
+        {
+            "number": 6057,
+            "numberInSurah": 14,
+            "ruku": 533,
+            "sajda": false,
+            "text": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا"
+        },
+        {
+            "number": 6058,
+            "numberInSurah": 15,
+            "ruku": 533,
+            "sajda": false,
+            "text": "وَلَا يَخَافُ عُقْبَٰهَا"
+        }
+    ]
+}

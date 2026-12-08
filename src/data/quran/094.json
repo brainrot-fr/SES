@@ -1,0 +1,66 @@
+{
+    "number": 94,
+    "name": "سُورَةُ الشَّرۡحِ",
+    "englishName": "Ash-Sharh",
+    "englishNameTranslation": "The Consolation",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 8,
+    "ayahs": [
+        {
+            "number": 6091,
+            "numberInSurah": 1,
+            "ruku": 536,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ"
+        },
+        {
+            "number": 6092,
+            "numberInSurah": 2,
+            "ruku": 536,
+            "sajda": false,
+            "text": "وَوَضَعْنَا عَنكَ وِزْرَكَ"
+        },
+        {
+            "number": 6093,
+            "numberInSurah": 3,
+            "ruku": 536,
+            "sajda": false,
+            "text": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ"
+        },
+        {
+            "number": 6094,
+            "numberInSurah": 4,
+            "ruku": 536,
+            "sajda": false,
+            "text": "وَرَفَعْنَا لَكَ ذِكْرَكَ"
+        },
+        {
+            "number": 6095,
+            "numberInSurah": 5,
+            "ruku": 536,
+            "sajda": false,
+            "text": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا"
+        },
+        {
+            "number": 6096,
+            "numberInSurah": 6,
+            "ruku": 536,
+            "sajda": false,
+            "text": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا"
+        },
+        {
+            "number": 6097,
+            "numberInSurah": 7,
+            "ruku": 536,
+            "sajda": false,
+            "text": "فَإِذَا فَرَغْتَ فَٱنصَبْ"
+        },
+        {
+            "number": 6098,
+            "numberInSurah": 8,
+            "ruku": 536,
+            "sajda": false,
+            "text": "وَإِلَىٰ رَبِّكَ فَٱرْغَب"
+        }
+    ]
+}

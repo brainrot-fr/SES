@@ -1,0 +1,66 @@
+{
+    "number": 99,
+    "name": "سُورَةُ الزَّلۡزَلَةِ",
+    "englishName": "Az-Zalzala",
+    "englishNameTranslation": "The Earthquake",
+    "revelationType": "Medinan",
+    "numberOfAyahs": 8,
+    "ayahs": [
+        {
+            "number": 6139,
+            "numberInSurah": 1,
+            "ruku": 541,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا"
+        },
+        {
+            "number": 6140,
+            "numberInSurah": 2,
+            "ruku": 541,
+            "sajda": false,
+            "text": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا"
+        },
+        {
+            "number": 6141,
+            "numberInSurah": 3,
+            "ruku": 541,
+            "sajda": false,
+            "text": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا"
+        },
+        {
+            "number": 6142,
+            "numberInSurah": 4,
+            "ruku": 541,
+            "sajda": false,
+            "text": "يَوْمَئِذٍۢ تُحَدِّثُ أَخْبَارَهَا"
+        },
+        {
+            "number": 6143,
+            "numberInSurah": 5,
+            "ruku": 541,
+            "sajda": false,
+            "text": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا"
+        },
+        {
+            "number": 6144,
+            "numberInSurah": 6,
+            "ruku": 541,
+            "sajda": false,
+            "text": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ"
+        },
+        {
+            "number": 6145,
+            "numberInSurah": 7,
+            "ruku": 541,
+            "sajda": false,
+            "text": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ"
+        },
+        {
+            "number": 6146,
+            "numberInSurah": 8,
+            "ruku": 541,
+            "sajda": false,
+            "text": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ"
+        }
+    ]
+}

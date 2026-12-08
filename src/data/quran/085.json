@@ -1,0 +1,164 @@
+{
+    "number": 85,
+    "name": "سُورَةُ البُرُوجِ",
+    "englishName": "Al-Burooj",
+    "englishNameTranslation": "The Constellations",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 22,
+    "ayahs": [
+        {
+            "number": 5910,
+            "numberInSurah": 1,
+            "ruku": 527,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ"
+        },
+        {
+            "number": 5911,
+            "numberInSurah": 2,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَٱلْيَوْمِ ٱلْمَوْعُودِ"
+        },
+        {
+            "number": 5912,
+            "numberInSurah": 3,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَشَاهِدٍۢ وَمَشْهُودٍۢ"
+        },
+        {
+            "number": 5913,
+            "numberInSurah": 4,
+            "ruku": 527,
+            "sajda": false,
+            "text": "قُتِلَ أَصْحَٰبُ ٱلْأُخْدُودِ"
+        },
+        {
+            "number": 5914,
+            "numberInSurah": 5,
+            "ruku": 527,
+            "sajda": false,
+            "text": "ٱلنَّارِ ذَاتِ ٱلْوَقُودِ"
+        },
+        {
+            "number": 5915,
+            "numberInSurah": 6,
+            "ruku": 527,
+            "sajda": false,
+            "text": "إِذْ هُمْ عَلَيْهَا قُعُودٌۭ"
+        },
+        {
+            "number": 5916,
+            "numberInSurah": 7,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌۭ"
+        },
+        {
+            "number": 5917,
+            "numberInSurah": 8,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ"
+        },
+        {
+            "number": 5918,
+            "numberInSurah": 9,
+            "ruku": 527,
+            "sajda": false,
+            "text": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ"
+        },
+        {
+            "number": 5919,
+            "numberInSurah": 10,
+            "ruku": 527,
+            "sajda": false,
+            "text": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ"
+        },
+        {
+            "number": 5920,
+            "numberInSurah": 11,
+            "ruku": 527,
+            "sajda": false,
+            "text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ جَنَّٰتٌۭ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ"
+        },
+        {
+            "number": 5921,
+            "numberInSurah": 12,
+            "ruku": 527,
+            "sajda": false,
+            "text": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ"
+        },
+        {
+            "number": 5922,
+            "numberInSurah": 13,
+            "ruku": 527,
+            "sajda": false,
+            "text": "إِنَّهُۥ هُوَ يُبْدِئُ وَيُعِيدُ"
+        },
+        {
+            "number": 5923,
+            "numberInSurah": 14,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ"
+        },
+        {
+            "number": 5924,
+            "numberInSurah": 15,
+            "ruku": 527,
+            "sajda": false,
+            "text": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ"
+        },
+        {
+            "number": 5925,
+            "numberInSurah": 16,
+            "ruku": 527,
+            "sajda": false,
+            "text": "فَعَّالٌۭ لِّمَا يُرِيدُ"
+        },
+        {
+            "number": 5926,
+            "numberInSurah": 17,
+            "ruku": 527,
+            "sajda": false,
+            "text": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ"
+        },
+        {
+            "number": 5927,
+            "numberInSurah": 18,
+            "ruku": 527,
+            "sajda": false,
+            "text": "فِرْعَوْنَ وَثَمُودَ"
+        },
+        {
+            "number": 5928,
+            "numberInSurah": 19,
+            "ruku": 527,
+            "sajda": false,
+            "text": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍۢ"
+        },
+        {
+            "number": 5929,
+            "numberInSurah": 20,
+            "ruku": 527,
+            "sajda": false,
+            "text": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ"
+        },
+        {
+            "number": 5930,
+            "numberInSurah": 21,
+            "ruku": 527,
+            "sajda": false,
+            "text": "بَلْ هُوَ قُرْءَانٌۭ مَّجِيدٌۭ"
+        },
+        {
+            "number": 5931,
+            "numberInSurah": 22,
+            "ruku": 527,
+            "sajda": false,
+            "text": "فِى لَوْحٍۢ مَّحْفُوظٍۭ"
+        }
+    ]
+}

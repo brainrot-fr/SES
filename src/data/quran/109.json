@@ -1,0 +1,52 @@
+{
+    "number": 109,
+    "name": "سُورَةُ الكَافِرُونَ",
+    "englishName": "Al-Kaafiroon",
+    "englishNameTranslation": "The Disbelievers",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 6,
+    "ayahs": [
+        {
+            "number": 6208,
+            "numberInSurah": 1,
+            "ruku": 551,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ"
+        },
+        {
+            "number": 6209,
+            "numberInSurah": 2,
+            "ruku": 551,
+            "sajda": false,
+            "text": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"
+        },
+        {
+            "number": 6210,
+            "numberInSurah": 3,
+            "ruku": 551,
+            "sajda": false,
+            "text": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ"
+        },
+        {
+            "number": 6211,
+            "numberInSurah": 4,
+            "ruku": 551,
+            "sajda": false,
+            "text": "وَلَآ أَنَا۠ عَابِدٌۭ مَّا عَبَدتُّمْ"
+        },
+        {
+            "number": 6212,
+            "numberInSurah": 5,
+            "ruku": 551,
+            "sajda": false,
+            "text": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ"
+        },
+        {
+            "number": 6213,
+            "numberInSurah": 6,
+            "ruku": 551,
+            "sajda": false,
+            "text": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ"
+        }
+    ]
+}

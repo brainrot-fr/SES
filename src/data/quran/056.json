@@ -1,0 +1,682 @@
+{
+    "number": 56,
+    "name": "سُورَةُ الوَاقِعَةِ",
+    "englishName": "Al-Waaqia",
+    "englishNameTranslation": "The Inevitable",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 96,
+    "ayahs": [
+        {
+            "number": 4980,
+            "numberInSurah": 1,
+            "ruku": 469,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا وَقَعَتِ ٱلْوَاقِعَةُ"
+        },
+        {
+            "number": 4981,
+            "numberInSurah": 2,
+            "ruku": 469,
+            "sajda": false,
+            "text": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ"
+        },
+        {
+            "number": 4982,
+            "numberInSurah": 3,
+            "ruku": 469,
+            "sajda": false,
+            "text": "خَافِضَةٌۭ رَّافِعَةٌ"
+        },
+        {
+            "number": 4983,
+            "numberInSurah": 4,
+            "ruku": 469,
+            "sajda": false,
+            "text": "إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّۭا"
+        },
+        {
+            "number": 4984,
+            "numberInSurah": 5,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَبُسَّتِ ٱلْجِبَالُ بَسًّۭا"
+        },
+        {
+            "number": 4985,
+            "numberInSurah": 6,
+            "ruku": 469,
+            "sajda": false,
+            "text": "فَكَانَتْ هَبَآءًۭ مُّنۢبَثًّۭا"
+        },
+        {
+            "number": 4986,
+            "numberInSurah": 7,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَكُنتُمْ أَزْوَٰجًۭا ثَلَٰثَةًۭ"
+        },
+        {
+            "number": 4987,
+            "numberInSurah": 8,
+            "ruku": 469,
+            "sajda": false,
+            "text": "فَأَصْحَٰبُ ٱلْمَيْمَنَةِ مَآ أَصْحَٰبُ ٱلْمَيْمَنَةِ"
+        },
+        {
+            "number": 4988,
+            "numberInSurah": 9,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَأَصْحَٰبُ ٱلْمَشْـَٔمَةِ مَآ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ"
+        },
+        {
+            "number": 4989,
+            "numberInSurah": 10,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَٱلسَّٰبِقُونَ ٱلسَّٰبِقُونَ"
+        },
+        {
+            "number": 4990,
+            "numberInSurah": 11,
+            "ruku": 469,
+            "sajda": false,
+            "text": "أُو۟لَٰٓئِكَ ٱلْمُقَرَّبُونَ"
+        },
+        {
+            "number": 4991,
+            "numberInSurah": 12,
+            "ruku": 469,
+            "sajda": false,
+            "text": "فِى جَنَّٰتِ ٱلنَّعِيمِ"
+        },
+        {
+            "number": 4992,
+            "numberInSurah": 13,
+            "ruku": 469,
+            "sajda": false,
+            "text": "ثُلَّةٌۭ مِّنَ ٱلْأَوَّلِينَ"
+        },
+        {
+            "number": 4993,
+            "numberInSurah": 14,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَقَلِيلٌۭ مِّنَ ٱلْءَاخِرِينَ"
+        },
+        {
+            "number": 4994,
+            "numberInSurah": 15,
+            "ruku": 469,
+            "sajda": false,
+            "text": "عَلَىٰ سُرُرٍۢ مَّوْضُونَةٍۢ"
+        },
+        {
+            "number": 4995,
+            "numberInSurah": 16,
+            "ruku": 469,
+            "sajda": false,
+            "text": "مُّتَّكِـِٔينَ عَلَيْهَا مُتَقَٰبِلِينَ"
+        },
+        {
+            "number": 4996,
+            "numberInSurah": 17,
+            "ruku": 469,
+            "sajda": false,
+            "text": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ"
+        },
+        {
+            "number": 4997,
+            "numberInSurah": 18,
+            "ruku": 469,
+            "sajda": false,
+            "text": "بِأَكْوَابٍۢ وَأَبَارِيقَ وَكَأْسٍۢ مِّن مَّعِينٍۢ"
+        },
+        {
+            "number": 4998,
+            "numberInSurah": 19,
+            "ruku": 469,
+            "sajda": false,
+            "text": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ"
+        },
+        {
+            "number": 4999,
+            "numberInSurah": 20,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَفَٰكِهَةٍۢ مِّمَّا يَتَخَيَّرُونَ"
+        },
+        {
+            "number": 5000,
+            "numberInSurah": 21,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَلَحْمِ طَيْرٍۢ مِّمَّا يَشْتَهُونَ"
+        },
+        {
+            "number": 5001,
+            "numberInSurah": 22,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَحُورٌ عِينٌۭ"
+        },
+        {
+            "number": 5002,
+            "numberInSurah": 23,
+            "ruku": 469,
+            "sajda": false,
+            "text": "كَأَمْثَٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ"
+        },
+        {
+            "number": 5003,
+            "numberInSurah": 24,
+            "ruku": 469,
+            "sajda": false,
+            "text": "جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ"
+        },
+        {
+            "number": 5004,
+            "numberInSurah": 25,
+            "ruku": 469,
+            "sajda": false,
+            "text": "لَا يَسْمَعُونَ فِيهَا لَغْوًۭا وَلَا تَأْثِيمًا"
+        },
+        {
+            "number": 5005,
+            "numberInSurah": 26,
+            "ruku": 469,
+            "sajda": false,
+            "text": "إِلَّا قِيلًۭا سَلَٰمًۭا سَلَٰمًۭا"
+        },
+        {
+            "number": 5006,
+            "numberInSurah": 27,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَأَصْحَٰبُ ٱلْيَمِينِ مَآ أَصْحَٰبُ ٱلْيَمِينِ"
+        },
+        {
+            "number": 5007,
+            "numberInSurah": 28,
+            "ruku": 469,
+            "sajda": false,
+            "text": "فِى سِدْرٍۢ مَّخْضُودٍۢ"
+        },
+        {
+            "number": 5008,
+            "numberInSurah": 29,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَطَلْحٍۢ مَّنضُودٍۢ"
+        },
+        {
+            "number": 5009,
+            "numberInSurah": 30,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَظِلٍّۢ مَّمْدُودٍۢ"
+        },
+        {
+            "number": 5010,
+            "numberInSurah": 31,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَمَآءٍۢ مَّسْكُوبٍۢ"
+        },
+        {
+            "number": 5011,
+            "numberInSurah": 32,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَفَٰكِهَةٍۢ كَثِيرَةٍۢ"
+        },
+        {
+            "number": 5012,
+            "numberInSurah": 33,
+            "ruku": 469,
+            "sajda": false,
+            "text": "لَّا مَقْطُوعَةٍۢ وَلَا مَمْنُوعَةٍۢ"
+        },
+        {
+            "number": 5013,
+            "numberInSurah": 34,
+            "ruku": 469,
+            "sajda": false,
+            "text": "وَفُرُشٍۢ مَّرْفُوعَةٍ"
+        },
+        {
+            "number": 5014,
+            "numberInSurah": 35,
+            "ruku": 469,
+            "sajda": false,
+            "text": "إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءًۭ"
+        },
+        {
+            "number": 5015,
+            "numberInSurah": 36,
+            "ruku": 469,
+            "sajda": false,
+            "text": "فَجَعَلْنَٰهُنَّ أَبْكَارًا"
+        },
+        {
+            "number": 5016,
+            "numberInSurah": 37,
+            "ruku": 469,
+            "sajda": false,
+            "text": "عُرُبًا أَتْرَابًۭا"
+        },
+        {
+            "number": 5017,
+            "numberInSurah": 38,
+            "ruku": 469,
+            "sajda": false,
+            "text": "لِّأَصْحَٰبِ ٱلْيَمِينِ"
+        },
+        {
+            "number": 5018,
+            "numberInSurah": 39,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ثُلَّةٌۭ مِّنَ ٱلْأَوَّلِينَ"
+        },
+        {
+            "number": 5019,
+            "numberInSurah": 40,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَثُلَّةٌۭ مِّنَ ٱلْءَاخِرِينَ"
+        },
+        {
+            "number": 5020,
+            "numberInSurah": 41,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَأَصْحَٰبُ ٱلشِّمَالِ مَآ أَصْحَٰبُ ٱلشِّمَالِ"
+        },
+        {
+            "number": 5021,
+            "numberInSurah": 42,
+            "ruku": 470,
+            "sajda": false,
+            "text": "فِى سَمُومٍۢ وَحَمِيمٍۢ"
+        },
+        {
+            "number": 5022,
+            "numberInSurah": 43,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَظِلٍّۢ مِّن يَحْمُومٍۢ"
+        },
+        {
+            "number": 5023,
+            "numberInSurah": 44,
+            "ruku": 470,
+            "sajda": false,
+            "text": "لَّا بَارِدٍۢ وَلَا كَرِيمٍ"
+        },
+        {
+            "number": 5024,
+            "numberInSurah": 45,
+            "ruku": 470,
+            "sajda": false,
+            "text": "إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُتْرَفِينَ"
+        },
+        {
+            "number": 5025,
+            "numberInSurah": 46,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَكَانُوا۟ يُصِرُّونَ عَلَى ٱلْحِنثِ ٱلْعَظِيمِ"
+        },
+        {
+            "number": 5026,
+            "numberInSurah": 47,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَٰمًا أَءِنَّا لَمَبْعُوثُونَ"
+        },
+        {
+            "number": 5027,
+            "numberInSurah": 48,
+            "ruku": 470,
+            "sajda": false,
+            "text": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ"
+        },
+        {
+            "number": 5028,
+            "numberInSurah": 49,
+            "ruku": 470,
+            "sajda": false,
+            "text": "قُلْ إِنَّ ٱلْأَوَّلِينَ وَٱلْءَاخِرِينَ"
+        },
+        {
+            "number": 5029,
+            "numberInSurah": 50,
+            "ruku": 470,
+            "sajda": false,
+            "text": "لَمَجْمُوعُونَ إِلَىٰ مِيقَٰتِ يَوْمٍۢ مَّعْلُومٍۢ"
+        },
+        {
+            "number": 5030,
+            "numberInSurah": 51,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ثُمَّ إِنَّكُمْ أَيُّهَا ٱلضَّآلُّونَ ٱلْمُكَذِّبُونَ"
+        },
+        {
+            "number": 5031,
+            "numberInSurah": 52,
+            "ruku": 470,
+            "sajda": false,
+            "text": "لَءَاكِلُونَ مِن شَجَرٍۢ مِّن زَقُّومٍۢ"
+        },
+        {
+            "number": 5032,
+            "numberInSurah": 53,
+            "ruku": 470,
+            "sajda": false,
+            "text": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ"
+        },
+        {
+            "number": 5033,
+            "numberInSurah": 54,
+            "ruku": 470,
+            "sajda": false,
+            "text": "فَشَٰرِبُونَ عَلَيْهِ مِنَ ٱلْحَمِيمِ"
+        },
+        {
+            "number": 5034,
+            "numberInSurah": 55,
+            "ruku": 470,
+            "sajda": false,
+            "text": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ"
+        },
+        {
+            "number": 5035,
+            "numberInSurah": 56,
+            "ruku": 470,
+            "sajda": false,
+            "text": "هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ"
+        },
+        {
+            "number": 5036,
+            "numberInSurah": 57,
+            "ruku": 470,
+            "sajda": false,
+            "text": "نَحْنُ خَلَقْنَٰكُمْ فَلَوْلَا تُصَدِّقُونَ"
+        },
+        {
+            "number": 5037,
+            "numberInSurah": 58,
+            "ruku": 470,
+            "sajda": false,
+            "text": "أَفَرَءَيْتُم مَّا تُمْنُونَ"
+        },
+        {
+            "number": 5038,
+            "numberInSurah": 59,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَٰلِقُونَ"
+        },
+        {
+            "number": 5039,
+            "numberInSurah": 60,
+            "ruku": 470,
+            "sajda": false,
+            "text": "نَحْنُ قَدَّرْنَا بَيْنَكُمُ ٱلْمَوْتَ وَمَا نَحْنُ بِمَسْبُوقِينَ"
+        },
+        {
+            "number": 5040,
+            "numberInSurah": 61,
+            "ruku": 470,
+            "sajda": false,
+            "text": "عَلَىٰٓ أَن نُّبَدِّلَ أَمْثَٰلَكُمْ وَنُنشِئَكُمْ فِى مَا لَا تَعْلَمُونَ"
+        },
+        {
+            "number": 5041,
+            "numberInSurah": 62,
+            "ruku": 470,
+            "sajda": false,
+            "text": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ"
+        },
+        {
+            "number": 5042,
+            "numberInSurah": 63,
+            "ruku": 470,
+            "sajda": false,
+            "text": "أَفَرَءَيْتُم مَّا تَحْرُثُونَ"
+        },
+        {
+            "number": 5043,
+            "numberInSurah": 64,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ"
+        },
+        {
+            "number": 5044,
+            "numberInSurah": 65,
+            "ruku": 470,
+            "sajda": false,
+            "text": "لَوْ نَشَآءُ لَجَعَلْنَٰهُ حُطَٰمًۭا فَظَلْتُمْ تَفَكَّهُونَ"
+        },
+        {
+            "number": 5045,
+            "numberInSurah": 66,
+            "ruku": 470,
+            "sajda": false,
+            "text": "إِنَّا لَمُغْرَمُونَ"
+        },
+        {
+            "number": 5046,
+            "numberInSurah": 67,
+            "ruku": 470,
+            "sajda": false,
+            "text": "بَلْ نَحْنُ مَحْرُومُونَ"
+        },
+        {
+            "number": 5047,
+            "numberInSurah": 68,
+            "ruku": 470,
+            "sajda": false,
+            "text": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ"
+        },
+        {
+            "number": 5048,
+            "numberInSurah": 69,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ءَأَنتُمْ أَنزَلْتُمُوهُ مِنَ ٱلْمُزْنِ أَمْ نَحْنُ ٱلْمُنزِلُونَ"
+        },
+        {
+            "number": 5049,
+            "numberInSurah": 70,
+            "ruku": 470,
+            "sajda": false,
+            "text": "لَوْ نَشَآءُ جَعَلْنَٰهُ أُجَاجًۭا فَلَوْلَا تَشْكُرُونَ"
+        },
+        {
+            "number": 5050,
+            "numberInSurah": 71,
+            "ruku": 470,
+            "sajda": false,
+            "text": "أَفَرَءَيْتُمُ ٱلنَّارَ ٱلَّتِى تُورُونَ"
+        },
+        {
+            "number": 5051,
+            "numberInSurah": 72,
+            "ruku": 470,
+            "sajda": false,
+            "text": "ءَأَنتُمْ أَنشَأْتُمْ شَجَرَتَهَآ أَمْ نَحْنُ ٱلْمُنشِـُٔونَ"
+        },
+        {
+            "number": 5052,
+            "numberInSurah": 73,
+            "ruku": 470,
+            "sajda": false,
+            "text": "نَحْنُ جَعَلْنَٰهَا تَذْكِرَةًۭ وَمَتَٰعًۭا لِّلْمُقْوِينَ"
+        },
+        {
+            "number": 5053,
+            "numberInSurah": 74,
+            "ruku": 470,
+            "sajda": false,
+            "text": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ"
+        },
+        {
+            "number": 5054,
+            "numberInSurah": 75,
+            "ruku": 471,
+            "sajda": false,
+            "text": "۞ فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ"
+        },
+        {
+            "number": 5055,
+            "numberInSurah": 76,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَإِنَّهُۥ لَقَسَمٌۭ لَّوْ تَعْلَمُونَ عَظِيمٌ"
+        },
+        {
+            "number": 5056,
+            "numberInSurah": 77,
+            "ruku": 471,
+            "sajda": false,
+            "text": "إِنَّهُۥ لَقُرْءَانٌۭ كَرِيمٌۭ"
+        },
+        {
+            "number": 5057,
+            "numberInSurah": 78,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فِى كِتَٰبٍۢ مَّكْنُونٍۢ"
+        },
+        {
+            "number": 5058,
+            "numberInSurah": 79,
+            "ruku": 471,
+            "sajda": false,
+            "text": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ"
+        },
+        {
+            "number": 5059,
+            "numberInSurah": 80,
+            "ruku": 471,
+            "sajda": false,
+            "text": "تَنزِيلٌۭ مِّن رَّبِّ ٱلْعَٰلَمِينَ"
+        },
+        {
+            "number": 5060,
+            "numberInSurah": 81,
+            "ruku": 471,
+            "sajda": false,
+            "text": "أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ"
+        },
+        {
+            "number": 5061,
+            "numberInSurah": 82,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ"
+        },
+        {
+            "number": 5062,
+            "numberInSurah": 83,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ"
+        },
+        {
+            "number": 5063,
+            "numberInSurah": 84,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَأَنتُمْ حِينَئِذٍۢ تَنظُرُونَ"
+        },
+        {
+            "number": 5064,
+            "numberInSurah": 85,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنكُمْ وَلَٰكِن لَّا تُبْصِرُونَ"
+        },
+        {
+            "number": 5065,
+            "numberInSurah": 86,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ"
+        },
+        {
+            "number": 5066,
+            "numberInSurah": 87,
+            "ruku": 471,
+            "sajda": false,
+            "text": "تَرْجِعُونَهَآ إِن كُنتُمْ صَٰدِقِينَ"
+        },
+        {
+            "number": 5067,
+            "numberInSurah": 88,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَأَمَّآ إِن كَانَ مِنَ ٱلْمُقَرَّبِينَ"
+        },
+        {
+            "number": 5068,
+            "numberInSurah": 89,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَرَوْحٌۭ وَرَيْحَانٌۭ وَجَنَّتُ نَعِيمٍۢ"
+        },
+        {
+            "number": 5069,
+            "numberInSurah": 90,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَأَمَّآ إِن كَانَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ"
+        },
+        {
+            "number": 5070,
+            "numberInSurah": 91,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَسَلَٰمٌۭ لَّكَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ"
+        },
+        {
+            "number": 5071,
+            "numberInSurah": 92,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَأَمَّآ إِن كَانَ مِنَ ٱلْمُكَذِّبِينَ ٱلضَّآلِّينَ"
+        },
+        {
+            "number": 5072,
+            "numberInSurah": 93,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَنُزُلٌۭ مِّنْ حَمِيمٍۢ"
+        },
+        {
+            "number": 5073,
+            "numberInSurah": 94,
+            "ruku": 471,
+            "sajda": false,
+            "text": "وَتَصْلِيَةُ جَحِيمٍ"
+        },
+        {
+            "number": 5074,
+            "numberInSurah": 95,
+            "ruku": 471,
+            "sajda": false,
+            "text": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلْيَقِينِ"
+        },
+        {
+            "number": 5075,
+            "numberInSurah": 96,
+            "ruku": 471,
+            "sajda": false,
+            "text": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ"
+        }
+    ]
+}

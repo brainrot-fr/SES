@@ -74,7 +74,6 @@ export default function ReelUpload() {
       setUploading(true);
       const media = await uploadPostMedia(file, {
         onProgress: setProgress,
-        userId: user.id,
         signal: controller.signal,
       });
       setUploading(false);

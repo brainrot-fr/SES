@@ -8,7 +8,8 @@ import { Input } from "@/components/shadcn/input";
 import { Progress } from "@/components/shadcn/progress";
 import { Textarea } from "@/components/shadcn/textarea";
 import FormError from "@/components/FormError";
-import { cloudinaryImageUrl, MediaValidationError, uploadPostMedia, validateMediaFile } from "@/lib/cloudinaryUpload";
+import { MediaValidationError, uploadPostMedia, validateMediaFile } from "@/lib/cloudinaryUpload";
+import { useMediaUrl } from "@/lib/useMediaUrl";
 import { ImagePlus, X } from "lucide-react";
 
 export default function PostComposer({ onCreate, onStateChange }) {
@@ -69,7 +70,6 @@ export default function PostComposer({ onCreate, onStateChange }) {
     try {
       const media = file
         ? await uploadPostMedia(file, {
-          userId: user.id,
           onProgress: setProgress,
         })
         : null;
@@ -91,14 +91,18 @@ export default function PostComposer({ onCreate, onStateChange }) {
     }
   };
 
-  const avatar = user?.user_metadata?.avatar_url;
+  const avatar = useMediaUrl(
+    user?.user_metadata?.avatar_url,
+    user?.id ? { kind: "avatar", userId: user.id, variant: "avatar" } : null,
+    "c_fill,w_96,h_96,f_auto,q_auto",
+  );
   const initial = (user?.user_metadata?.display_name || user?.email || "?").slice(0, 1).toUpperCase();
 
   return (
     <form id="social-post-compose-form" className="grid gap-3 p-4" onSubmit={submit}>
       <div className="flex items-start gap-3">
         <Avatar>
-          <AvatarImage src={cloudinaryImageUrl(avatar, "c_fill,w_96,h_96,f_auto,q_auto") || undefined} alt="" />
+          <AvatarImage src={avatar || undefined} alt="" />
           <AvatarFallback>{initial}</AvatarFallback>
         </Avatar>
         <Textarea

@@ -7,7 +7,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 import { splitCaption } from "@/features/social/reelRanking";
 import SocialCommentsSheet from "@/features/social/SocialComments";
 import { DeleteDialog, ReportDialog, usePostActions } from "@/features/social/postActions";
-import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload";
+import { useMediaUrl } from "@/lib/useMediaUrl";
 import { Ellipsis, Eye, Heart, MessageCircle, Share2 } from "lucide-react";
 
 export default function PostCard({
@@ -55,9 +55,16 @@ export default function PostCard({
   const date = new Intl.RelativeTimeFormat(lang === "ur" ? "ur" : "en", { numeric: "auto" })
     .format(-Math.floor(elapsedSeconds / relativeUnit[1]), relativeUnit[0]);
   const authorName = post.author_display_name || t("socialUnknownAuthor");
-  const authorAvatar = cloudinaryImageUrl(
+  const authorAvatar = useMediaUrl(
     post.author_avatar_url || (post.author_id === user?.id ? user.user_metadata?.avatar_url : null),
+    post.author_id ? { kind: "avatar", userId: post.author_id, variant: "avatar" } : null,
     "c_fill,w_256,h_256,f_auto,q_auto",
+  );
+  const isVideo = post.media_type === "video";
+  const mediaSrc = useMediaUrl(
+    post.media_url,
+    post.media_type ? { kind: "post", id: post.id, variant: isVideo ? "video" : "image_full" } : null,
+    isVideo ? undefined : "f_auto,q_auto,w_1080",
   );
   const { caption, hashtags } = splitCaption(post.body || "");
 
@@ -104,7 +111,7 @@ export default function PostCard({
     <Card ref={cardRef} className="gap-3 rounded-xl border p-4 shadow-sm [content-visibility:auto] [contain-intrinsic-size:auto_320px]">
       <header className="flex min-w-0 items-center gap-3">
         <Avatar size="lg">
-          <AvatarImage src={cloudinaryImageUrl(authorAvatar, "c_fill,w_256,h_256,f_auto,q_auto") || undefined} alt="" />
+          <AvatarImage src={authorAvatar || undefined} alt="" />
           <AvatarFallback>{authorName.slice(0, 1).toUpperCase()}</AvatarFallback>
         </Avatar>
         <div className="flex min-w-0 flex-1 flex-col">
@@ -136,10 +143,10 @@ export default function PostCard({
       {hashtags.length > 0 && <div className="flex flex-wrap gap-2" aria-label={t("socialTopics")}>{hashtags.map((tag, index) => <span key={`${tag}-${index}`} className="rounded-full bg-secondary px-2.5 py-1 text-xs text-secondary-foreground">{tag}</span>)}</div>}
       {post.media_url && !mediaError && (
         <div className="w-full overflow-hidden rounded-lg bg-muted" style={post.media_width > 0 && post.media_height > 0 ? { aspectRatio: `${post.media_width} / ${post.media_height}` } : undefined}>
-          {post.media_type === "video" ? (
-            <video className="max-h-[min(68vh,660px)] w-full object-contain" src={post.media_url} controls playsInline preload="none" aria-label={t("socialVideo")} onError={() => setMediaError(true)} />
+          {!mediaSrc ? null : isVideo ? (
+            <video className="max-h-[min(68vh,660px)] w-full object-contain" src={mediaSrc} controls playsInline preload="none" aria-label={t("socialVideo")} onError={() => setMediaError(true)} />
           ) : (
-            <img className="max-h-[min(68vh,660px)] w-full object-contain" src={cloudinaryImageUrl(post.media_url, "f_auto,q_auto,w_1080")} alt={post.media_alt || t("socialImage")} loading="lazy" onError={() => setMediaError(true)} />
+            <img className="max-h-[min(68vh,660px)] w-full object-contain" src={mediaSrc} alt={post.media_alt || t("socialImage")} loading="lazy" onError={() => setMediaError(true)} />
           )}
         </div>
       )}

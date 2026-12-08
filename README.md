@@ -1,9 +1,9 @@
-# SES
+# Musaddiqeen
 
 ## Google sign-in
 
 In Supabase Auth URL Configuration, allow `https://ses-mvp.vercel.app/**` and
-`ses://auth-callback` as redirect URLs. In the Google OAuth client, use the
+`musaddiqeen://auth-callback` as redirect URLs. In the Google OAuth client, use the
 Supabase project's `https://<project-ref>.supabase.co/auth/v1/callback` as its
 authorized redirect URI.
 
@@ -28,8 +28,8 @@ hands its APNs token to the Firebase SDK and registers the resulting FCM token,
 so `send-naql-push` needs no iOS-specific path. To turn it on:
 
 1. In the Apple Developer portal, enable Push Notifications for
-   `app.vercel.sesmvp` and create an APNs auth key (.p8).
-2. In the Firebase console, add an iOS app with bundle ID `app.vercel.sesmvp`,
+   `org.musaddiqeen` and create an APNs auth key (.p8).
+2. In the Firebase console, add an iOS app with bundle ID `org.musaddiqeen`,
    upload the APNs key under Cloud Messaging, and download
    `GoogleService-Info.plist` to `ios/App/App/` (it is git-ignored, like
    `google-services.json`).

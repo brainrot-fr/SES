@@ -7,10 +7,10 @@ def androidVersionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
 def androidVersionName = System.getenv("GITHUB_REF_NAME") ?: "1.0"
 
 android {
-    namespace = "app.vercel.sesmvp"
+    namespace = "org.musaddiqeen"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "app.vercel.sesmvp"
+        applicationId "org.musaddiqeen"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode androidVersionCode

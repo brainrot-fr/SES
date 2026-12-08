@@ -46,8 +46,8 @@ const AUDIO_CDN = 'https://cdn.islamic.network/quran/audio';
 // Reciters are available at different bitrates. Start with high quality, then
 // fall back until playback succeeds.
 const AUDIO_BITRATES = [192, 160, 128, 96, 64, 48, 32];
-const RECITER_STORAGE_KEY = 'ses-quran-reciter';
-const RECITER_BITRATE_KEY = 'ses-quran-reciter-bitrate-v2';
+const RECITER_STORAGE_KEY = 'musaddiqeen-quran-reciter';
+const RECITER_BITRATE_KEY = 'musaddiqeen-quran-reciter-bitrate-v2';
 
 const BISMILLAH = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ';
 const normalizeArabicForMatch = (text) =>

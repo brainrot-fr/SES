@@ -6,8 +6,8 @@ import { destroyCloudinaryAsset, getCloudinaryAssetFromUrl } from "./cloudinary.
 test("extracts image public IDs from Cloudinary URLs", () => {
   assert.deepEqual(
     getCloudinaryAssetFromUrl(
-      "https://res.cloudinary.com/ses/image/upload/v1730000000/profiles/user/avatar.webp",
-      "ses",
+      "https://res.cloudinary.com/musaddiqeen/image/upload/v1730000000/profiles/user/avatar.webp",
+      "musaddiqeen",
     ),
     { publicId: "profiles/user/avatar", resourceType: "image" },
   );
@@ -16,8 +16,8 @@ test("extracts image public IDs from Cloudinary URLs", () => {
 test("extracts public IDs after transformations and versions", () => {
   assert.deepEqual(
     getCloudinaryAssetFromUrl(
-      "https://res.cloudinary.com/ses/video/upload/c_fill,w_80/v1730000000/posts/reel.mp4",
-      "ses",
+      "https://res.cloudinary.com/musaddiqeen/video/upload/c_fill,w_80/v1730000000/posts/reel.mp4",
+      "musaddiqeen",
     ),
     { publicId: "posts/reel", resourceType: "video" },
   );
@@ -26,17 +26,17 @@ test("extracts public IDs after transformations and versions", () => {
 test("extracts public IDs from authenticated delivery URLs", () => {
   assert.deepEqual(
     getCloudinaryAssetFromUrl(
-      "https://res.cloudinary.com/ses/image/authenticated/s--signature--/v1730000000/ses-posts/female/user/post.webp",
-      "ses",
+      "https://res.cloudinary.com/musaddiqeen/image/authenticated/s--signature--/v1730000000/musaddiqeen-posts/female/user/post.webp",
+      "musaddiqeen",
     ),
-    { publicId: "ses-posts/female/user/post", resourceType: "image" },
+    { publicId: "musaddiqeen-posts/female/user/post", resourceType: "image" },
   );
 });
 
 test("ignores non-Cloudinary URLs and URLs from another cloud", () => {
-  assert.equal(getCloudinaryAssetFromUrl("https://example.com/avatar.jpg", "ses"), null);
+  assert.equal(getCloudinaryAssetFromUrl("https://example.com/avatar.jpg", "musaddiqeen"), null);
   assert.equal(
-    getCloudinaryAssetFromUrl("https://res.cloudinary.com/other/image/upload/a.jpg", "ses"),
+    getCloudinaryAssetFromUrl("https://res.cloudinary.com/other/image/upload/a.jpg", "musaddiqeen"),
     null,
   );
 });
@@ -45,14 +45,14 @@ test("accepts already-removed assets for safe retries", async () => {
   let request;
   await destroyCloudinaryAsset(
     { publicId: "posts/reel", resourceType: "video" },
-    { cloudName: "ses", apiKey: "key", apiSecret: "secret" },
+    { cloudName: "musaddiqeen", apiKey: "key", apiSecret: "secret" },
     async (url, options) => {
       request = { url, options };
       return Response.json({ result: "not found" });
     },
   );
 
-  assert.equal(request.url, "https://api.cloudinary.com/v1_1/ses/video/destroy");
+  assert.equal(request.url, "https://api.cloudinary.com/v1_1/musaddiqeen/video/destroy");
   assert.equal(request.options.method, "POST");
   assert.equal(
     new URLSearchParams(request.options.body).get("public_id"),
@@ -74,7 +74,7 @@ test("treats a not-found response as success even when Cloudinary uses HTTP 404"
   await assert.doesNotReject(
     destroyCloudinaryAsset(
       { publicId: "posts/reel", resourceType: "video" },
-      { cloudName: "ses", apiKey: "key", apiSecret: "secret" },
+      { cloudName: "musaddiqeen", apiKey: "key", apiSecret: "secret" },
       async () => Response.json({ result: "not found" }, { status: 404 }),
     ),
   );

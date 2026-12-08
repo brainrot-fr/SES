@@ -17,7 +17,7 @@ export {
 } from "@/features/verification/verificationRules";
 
 const PHOTO_QUALITY = 0.7;
-const DRAFT_KEY = "ses-verification-draft-v1";
+const DRAFT_KEY = "musaddiqeen-verification-draft-v1";
 
 export async function createVerificationRequest() {
   const { data, error } = await supabase.rpc("create_verification_request");

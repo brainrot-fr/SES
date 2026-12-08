@@ -12,7 +12,7 @@ import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload";
 
 export { getReelPosterUrl, splitCaption };
 
-export const REEL_MUTE_KEY = "ses-reels-muted-v1";
+export const REEL_MUTE_KEY = "musaddiqeen-reels-muted-v1";
 const DOUBLE_TAP_WINDOW_MS = 280;
 
 export default function ReelCard({

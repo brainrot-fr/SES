@@ -36,7 +36,7 @@ import { fetchBlockedUsers, unblockUser, updateSocialProfile } from "@/features/
 import { getDisplayName } from "@/features/auth/authSession";
 import "@/features/settings/settingsdashboard.css";
 
-const REMINDER_SLOTS_KEY = "ses-naql-slots-per-day";
+const REMINDER_SLOTS_KEY = "musaddiqeen-naql-slots-per-day";
 
 function getSavedReminderSlotsPerDay() {
   try {

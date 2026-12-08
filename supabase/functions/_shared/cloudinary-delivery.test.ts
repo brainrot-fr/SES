@@ -50,8 +50,8 @@ Deno.test("validates the kind-specific item shape", () => {
 Deno.test("parses only authenticated Cloudinary asset URLs", () => {
   assertEquals(
     parseCloudinaryAssetUrl(
-      "https://res.cloudinary.com/ses/image/authenticated/s--signature--/v1730000000/profiles/user/avatar.webp",
-      "ses",
+      "https://res.cloudinary.com/musaddiqeen/image/authenticated/s--signature--/v1730000000/profiles/user/avatar.webp",
+      "musaddiqeen",
     ),
     {
       publicId: "profiles/user/avatar",
@@ -62,8 +62,8 @@ Deno.test("parses only authenticated Cloudinary asset URLs", () => {
   );
   assertEquals(
     parseCloudinaryAssetUrl(
-      "https://res.cloudinary.com/ses/image/upload/v1730000000/profiles/user/avatar.webp",
-      "ses",
+      "https://res.cloudinary.com/musaddiqeen/image/upload/v1730000000/profiles/user/avatar.webp",
+      "musaddiqeen",
     ),
     null,
   );

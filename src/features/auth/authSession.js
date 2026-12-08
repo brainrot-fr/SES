@@ -19,7 +19,7 @@ import { clearProfileCache } from '@/features/account/profileCache.js';
 
 export { getDisplayName };
 
-const AUTH_CALLBACK_URL = 'ses://auth-callback';
+const AUTH_CALLBACK_URL = 'musaddiqeen://auth-callback';
 
 function createAuthError(code) {
   const error = new Error(code);
@@ -141,10 +141,10 @@ export async function signUpWithPassword(username, email, password) {
 
 export async function signOut() {
   clearProfileCache();
-  const pushToken = localStorage.getItem('ses-push-token');
+  const pushToken = localStorage.getItem('musaddiqeen-push-token');
   if (pushToken) {
     try { await supabase.rpc('unregister_device_token', { p_token: pushToken }); } catch { /* best effort */ }
-    localStorage.removeItem('ses-push-token');
+    localStorage.removeItem('musaddiqeen-push-token');
   }
   const { error } = await supabase.auth.signOut({ scope: 'local' });
   if (error) throw error;
@@ -154,7 +154,7 @@ export async function deleteAccount() {
   const { error } = await supabase.functions.invoke('delete-account');
   if (error) throw error;
 
-  localStorage.removeItem('ses-push-token');
+  localStorage.removeItem('musaddiqeen-push-token');
   clearProfileCache();
   const { error: signOutError } = await supabase.auth.signOut({ scope: 'local' });
   if (signOutError) throw signOutError;
@@ -179,7 +179,7 @@ export function listenForAuthRedirect(onEmailUpgradeConfirmed, onError) {
     handledUrls.add(url);
 
     try {
-      const parsed = new URL(url.replace('ses://', 'https://'));
+      const parsed = new URL(url.replace('musaddiqeen://', 'https://'));
       const authError = parsed.searchParams.get('error_description') || parsed.searchParams.get('error');
       if (authError) throw new Error(authError);
 

@@ -1,4 +1,4 @@
-package app.vercel.sesmvp;
+package org.musaddiqeen;
 
 import com.getcapacitor.BridgeActivity;
 

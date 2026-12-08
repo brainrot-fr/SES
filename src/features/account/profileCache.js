@@ -1,4 +1,4 @@
-const PROFILE_CACHE_KEY = "ses-profile-cache-v1";
+const PROFILE_CACHE_KEY = "musaddiqeen-profile-cache-v1";
 
 export function readCachedProfile() {
   try {

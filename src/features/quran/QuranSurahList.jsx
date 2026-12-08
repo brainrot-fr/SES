@@ -22,8 +22,8 @@ export default function QuranSurahList({
   const [error, setError] = useState(null);
   const [query, setQuery] = useState('');
   const [loadAttempt, setLoadAttempt] = useState(0);
-  const [continueSurah] = useState(() => Number(localStorage.getItem('ses-current-surah')) || null);
-  const [continueAyah] = useState(() => Number(localStorage.getItem('ses-current-ayah')) || 1);
+  const [continueSurah] = useState(() => Number(localStorage.getItem('musaddiqeen-current-surah')) || null);
+  const [continueAyah] = useState(() => Number(localStorage.getItem('musaddiqeen-current-ayah')) || 1);
 
   useEffect(() => {
     if (initialSurahs) {

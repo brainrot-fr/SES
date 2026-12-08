@@ -1,0 +1,157 @@
+{
+    "number": 92,
+    "name": "سُورَةُ اللَّيۡلِ",
+    "englishName": "Al-Lail",
+    "englishNameTranslation": "The Night",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 21,
+    "ayahs": [
+        {
+            "number": 6059,
+            "numberInSurah": 1,
+            "ruku": 534,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلَّيْلِ إِذَا يَغْشَىٰ"
+        },
+        {
+            "number": 6060,
+            "numberInSurah": 2,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ"
+        },
+        {
+            "number": 6061,
+            "numberInSurah": 3,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ"
+        },
+        {
+            "number": 6062,
+            "numberInSurah": 4,
+            "ruku": 534,
+            "sajda": false,
+            "text": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ"
+        },
+        {
+            "number": 6063,
+            "numberInSurah": 5,
+            "ruku": 534,
+            "sajda": false,
+            "text": "فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ"
+        },
+        {
+            "number": 6064,
+            "numberInSurah": 6,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَصَدَّقَ بِٱلْحُسْنَىٰ"
+        },
+        {
+            "number": 6065,
+            "numberInSurah": 7,
+            "ruku": 534,
+            "sajda": false,
+            "text": "فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ"
+        },
+        {
+            "number": 6066,
+            "numberInSurah": 8,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ"
+        },
+        {
+            "number": 6067,
+            "numberInSurah": 9,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَكَذَّبَ بِٱلْحُسْنَىٰ"
+        },
+        {
+            "number": 6068,
+            "numberInSurah": 10,
+            "ruku": 534,
+            "sajda": false,
+            "text": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ"
+        },
+        {
+            "number": 6069,
+            "numberInSurah": 11,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ"
+        },
+        {
+            "number": 6070,
+            "numberInSurah": 12,
+            "ruku": 534,
+            "sajda": false,
+            "text": "إِنَّ عَلَيْنَا لَلْهُدَىٰ"
+        },
+        {
+            "number": 6071,
+            "numberInSurah": 13,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَإِنَّ لَنَا لَلْءَاخِرَةَ وَٱلْأُولَىٰ"
+        },
+        {
+            "number": 6072,
+            "numberInSurah": 14,
+            "ruku": 534,
+            "sajda": false,
+            "text": "فَأَنذَرْتُكُمْ نَارًۭا تَلَظَّىٰ"
+        },
+        {
+            "number": 6073,
+            "numberInSurah": 15,
+            "ruku": 534,
+            "sajda": false,
+            "text": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى"
+        },
+        {
+            "number": 6074,
+            "numberInSurah": 16,
+            "ruku": 534,
+            "sajda": false,
+            "text": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ"
+        },
+        {
+            "number": 6075,
+            "numberInSurah": 17,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى"
+        },
+        {
+            "number": 6076,
+            "numberInSurah": 18,
+            "ruku": 534,
+            "sajda": false,
+            "text": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ"
+        },
+        {
+            "number": 6077,
+            "numberInSurah": 19,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍۢ تُجْزَىٰٓ"
+        },
+        {
+            "number": 6078,
+            "numberInSurah": 20,
+            "ruku": 534,
+            "sajda": false,
+            "text": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ"
+        },
+        {
+            "number": 6079,
+            "numberInSurah": 21,
+            "ruku": 534,
+            "sajda": false,
+            "text": "وَلَسَوْفَ يَرْضَىٰ"
+        }
+    ]
+}

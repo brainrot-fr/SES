@@ -1,0 +1,59 @@
+{
+    "number": 1,
+    "name": "سُورَةُ ٱلْفَاتِحَةِ",
+    "englishName": "Al-Faatiha",
+    "englishNameTranslation": "The Opening",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 7,
+    "ayahs": [
+        {
+            "number": 1,
+            "numberInSurah": 1,
+            "ruku": 1,
+            "sajda": false,
+            "text": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        },
+        {
+            "number": 2,
+            "numberInSurah": 2,
+            "ruku": 1,
+            "sajda": false,
+            "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        },
+        {
+            "number": 3,
+            "numberInSurah": 3,
+            "ruku": 1,
+            "sajda": false,
+            "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        },
+        {
+            "number": 4,
+            "numberInSurah": 4,
+            "ruku": 1,
+            "sajda": false,
+            "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+        },
+        {
+            "number": 5,
+            "numberInSurah": 5,
+            "ruku": 1,
+            "sajda": false,
+            "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+        },
+        {
+            "number": 6,
+            "numberInSurah": 6,
+            "ruku": 1,
+            "sajda": false,
+            "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+        },
+        {
+            "number": 7,
+            "numberInSurah": 7,
+            "ruku": 1,
+            "sajda": false,
+            "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+        }
+    ]
+}

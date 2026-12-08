@@ -1,0 +1,38 @@
+{
+    "number": 106,
+    "name": "سُورَةُ قُرَيۡشٍ",
+    "englishName": "Quraish",
+    "englishNameTranslation": "Quraysh",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 4,
+    "ayahs": [
+        {
+            "number": 6194,
+            "numberInSurah": 1,
+            "ruku": 548,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لِإِيلَٰفِ قُرَيْشٍ"
+        },
+        {
+            "number": 6195,
+            "numberInSurah": 2,
+            "ruku": 548,
+            "sajda": false,
+            "text": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ"
+        },
+        {
+            "number": 6196,
+            "numberInSurah": 3,
+            "ruku": 548,
+            "sajda": false,
+            "text": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ"
+        },
+        {
+            "number": 6197,
+            "numberInSurah": 4,
+            "ruku": 548,
+            "sajda": false,
+            "text": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ"
+        }
+    ]
+}

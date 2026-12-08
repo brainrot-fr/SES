@@ -1,0 +1,31 @@
+{
+    "number": 110,
+    "name": "سُورَةُ النَّصۡرِ",
+    "englishName": "An-Nasr",
+    "englishNameTranslation": "Divine Support",
+    "revelationType": "Medinan",
+    "numberOfAyahs": 3,
+    "ayahs": [
+        {
+            "number": 6214,
+            "numberInSurah": 1,
+            "ruku": 552,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"
+        },
+        {
+            "number": 6215,
+            "numberInSurah": 2,
+            "ruku": 552,
+            "sajda": false,
+            "text": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا"
+        },
+        {
+            "number": 6216,
+            "numberInSurah": 3,
+            "ruku": 552,
+            "sajda": false,
+            "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا"
+        }
+    ]
+}

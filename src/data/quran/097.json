@@ -1,0 +1,45 @@
+{
+    "number": 97,
+    "name": "سُورَةُ القَدۡرِ",
+    "englishName": "Al-Qadr",
+    "englishNameTranslation": "The Power, Fate",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 5,
+    "ayahs": [
+        {
+            "number": 6126,
+            "numberInSurah": 1,
+            "ruku": 539,
+            "sajda": false,
+            "text": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ"
+        },
+        {
+            "number": 6127,
+            "numberInSurah": 2,
+            "ruku": 539,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ"
+        },
+        {
+            "number": 6128,
+            "numberInSurah": 3,
+            "ruku": 539,
+            "sajda": false,
+            "text": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌۭ مِّنْ أَلْفِ شَهْرٍۢ"
+        },
+        {
+            "number": 6129,
+            "numberInSurah": 4,
+            "ruku": 539,
+            "sajda": false,
+            "text": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ"
+        },
+        {
+            "number": 6130,
+            "numberInSurah": 5,
+            "ruku": 539,
+            "sajda": false,
+            "text": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ"
+        }
+    ]
+}

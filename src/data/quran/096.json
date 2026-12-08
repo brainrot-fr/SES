@@ -1,0 +1,147 @@
+{
+    "number": 96,
+    "name": "سُورَةُ العَلَقِ",
+    "englishName": "Al-Alaq",
+    "englishNameTranslation": "The Clot",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 19,
+    "ayahs": [
+        {
+            "number": 6107,
+            "numberInSurah": 1,
+            "ruku": 538,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ"
+        },
+        {
+            "number": 6108,
+            "numberInSurah": 2,
+            "ruku": 538,
+            "sajda": false,
+            "text": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ"
+        },
+        {
+            "number": 6109,
+            "numberInSurah": 3,
+            "ruku": 538,
+            "sajda": false,
+            "text": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ"
+        },
+        {
+            "number": 6110,
+            "numberInSurah": 4,
+            "ruku": 538,
+            "sajda": false,
+            "text": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ"
+        },
+        {
+            "number": 6111,
+            "numberInSurah": 5,
+            "ruku": 538,
+            "sajda": false,
+            "text": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ"
+        },
+        {
+            "number": 6112,
+            "numberInSurah": 6,
+            "ruku": 538,
+            "sajda": false,
+            "text": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ"
+        },
+        {
+            "number": 6113,
+            "numberInSurah": 7,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ"
+        },
+        {
+            "number": 6114,
+            "numberInSurah": 8,
+            "ruku": 538,
+            "sajda": false,
+            "text": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ"
+        },
+        {
+            "number": 6115,
+            "numberInSurah": 9,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ"
+        },
+        {
+            "number": 6116,
+            "numberInSurah": 10,
+            "ruku": 538,
+            "sajda": false,
+            "text": "عَبْدًا إِذَا صَلَّىٰٓ"
+        },
+        {
+            "number": 6117,
+            "numberInSurah": 11,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ"
+        },
+        {
+            "number": 6118,
+            "numberInSurah": 12,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ"
+        },
+        {
+            "number": 6119,
+            "numberInSurah": 13,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ"
+        },
+        {
+            "number": 6120,
+            "numberInSurah": 14,
+            "ruku": 538,
+            "sajda": false,
+            "text": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ"
+        },
+        {
+            "number": 6121,
+            "numberInSurah": 15,
+            "ruku": 538,
+            "sajda": false,
+            "text": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ"
+        },
+        {
+            "number": 6122,
+            "numberInSurah": 16,
+            "ruku": 538,
+            "sajda": false,
+            "text": "نَاصِيَةٍۢ كَٰذِبَةٍ خَاطِئَةٍۢ"
+        },
+        {
+            "number": 6123,
+            "numberInSurah": 17,
+            "ruku": 538,
+            "sajda": false,
+            "text": "فَلْيَدْعُ نَادِيَهُۥ"
+        },
+        {
+            "number": 6124,
+            "numberInSurah": 18,
+            "ruku": 538,
+            "sajda": false,
+            "text": "سَنَدْعُ ٱلزَّبَانِيَةَ"
+        },
+        {
+            "number": 6125,
+            "numberInSurah": 19,
+            "ruku": 538,
+            "sajda": {
+                "id": 15,
+                "recommended": false,
+                "obligatory": true
+            },
+            "text": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩"
+        }
+    ]
+}

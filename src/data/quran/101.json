@@ -1,0 +1,87 @@
+{
+    "number": 101,
+    "name": "سُورَةُ القَارِعَةِ",
+    "englishName": "Al-Qaari'a",
+    "englishNameTranslation": "The Calamity",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 11,
+    "ayahs": [
+        {
+            "number": 6158,
+            "numberInSurah": 1,
+            "ruku": 543,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلْقَارِعَةُ"
+        },
+        {
+            "number": 6159,
+            "numberInSurah": 2,
+            "ruku": 543,
+            "sajda": false,
+            "text": "مَا ٱلْقَارِعَةُ"
+        },
+        {
+            "number": 6160,
+            "numberInSurah": 3,
+            "ruku": 543,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ"
+        },
+        {
+            "number": 6161,
+            "numberInSurah": 4,
+            "ruku": 543,
+            "sajda": false,
+            "text": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ"
+        },
+        {
+            "number": 6162,
+            "numberInSurah": 5,
+            "ruku": 543,
+            "sajda": false,
+            "text": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ"
+        },
+        {
+            "number": 6163,
+            "numberInSurah": 6,
+            "ruku": 543,
+            "sajda": false,
+            "text": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ"
+        },
+        {
+            "number": 6164,
+            "numberInSurah": 7,
+            "ruku": 543,
+            "sajda": false,
+            "text": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ"
+        },
+        {
+            "number": 6165,
+            "numberInSurah": 8,
+            "ruku": 543,
+            "sajda": false,
+            "text": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ"
+        },
+        {
+            "number": 6166,
+            "numberInSurah": 9,
+            "ruku": 543,
+            "sajda": false,
+            "text": "فَأُمُّهُۥ هَاوِيَةٌۭ"
+        },
+        {
+            "number": 6167,
+            "numberInSurah": 10,
+            "ruku": 543,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ"
+        },
+        {
+            "number": 6168,
+            "numberInSurah": 11,
+            "ruku": 543,
+            "sajda": false,
+            "text": "نَارٌ حَامِيَةٌۢ"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "number": 103,
+    "name": "سُورَةُ العَصۡرِ",
+    "englishName": "Al-Asr",
+    "englishNameTranslation": "The Declining Day, Epoch",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 3,
+    "ayahs": [
+        {
+            "number": 6177,
+            "numberInSurah": 1,
+            "ruku": 545,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ"
+        },
+        {
+            "number": 6178,
+            "numberInSurah": 2,
+            "ruku": 545,
+            "sajda": false,
+            "text": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ"
+        },
+        {
+            "number": 6179,
+            "numberInSurah": 3,
+            "ruku": 545,
+            "sajda": false,
+            "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ"
+        }
+    ]
+}

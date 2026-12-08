@@ -1,5 +1,7 @@
 # Project rules
 
-Before creating or changing ANY UI (pages, components, CSS, layout, styling), read UI_GUIDELINES.md at the repo root in full, then post the "UI preflight" from section 0 of that file before writing code. This applies to small tweaks too. Never add a new container style (border + radius + shadow) outside what that file allows.
-
 Use components from src/components/shadcn before writing custom ones.
+
+Run `npm run lint` before finishing UI work: it checks i18n keys and the CSS policy (no `!important`, no `[data-slot]` selectors).
+
+Quran text lives in src/data/quran/, one JSON file per surah. Load it only through `fetchSurah` in src/features/quran/quranData.js so each surah stays its own lazy chunk; never import the whole folder or a combined file eagerly.

@@ -1,0 +1,150 @@
+{
+    "number": 90,
+    "name": "سُورَةُ البَلَدِ",
+    "englishName": "Al-Balad",
+    "englishNameTranslation": "The City",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 20,
+    "ayahs": [
+        {
+            "number": 6024,
+            "numberInSurah": 1,
+            "ruku": 532,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ"
+        },
+        {
+            "number": 6025,
+            "numberInSurah": 2,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ"
+        },
+        {
+            "number": 6026,
+            "numberInSurah": 3,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَوَالِدٍۢ وَمَا وَلَدَ"
+        },
+        {
+            "number": 6027,
+            "numberInSurah": 4,
+            "ruku": 532,
+            "sajda": false,
+            "text": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ"
+        },
+        {
+            "number": 6028,
+            "numberInSurah": 5,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌۭ"
+        },
+        {
+            "number": 6029,
+            "numberInSurah": 6,
+            "ruku": 532,
+            "sajda": false,
+            "text": "يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا"
+        },
+        {
+            "number": 6030,
+            "numberInSurah": 7,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ"
+        },
+        {
+            "number": 6031,
+            "numberInSurah": 8,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ"
+        },
+        {
+            "number": 6032,
+            "numberInSurah": 9,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَلِسَانًۭا وَشَفَتَيْنِ"
+        },
+        {
+            "number": 6033,
+            "numberInSurah": 10,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ"
+        },
+        {
+            "number": 6034,
+            "numberInSurah": 11,
+            "ruku": 532,
+            "sajda": false,
+            "text": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ"
+        },
+        {
+            "number": 6035,
+            "numberInSurah": 12,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ"
+        },
+        {
+            "number": 6036,
+            "numberInSurah": 13,
+            "ruku": 532,
+            "sajda": false,
+            "text": "فَكُّ رَقَبَةٍ"
+        },
+        {
+            "number": 6037,
+            "numberInSurah": 14,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ"
+        },
+        {
+            "number": 6038,
+            "numberInSurah": 15,
+            "ruku": 532,
+            "sajda": false,
+            "text": "يَتِيمًۭا ذَا مَقْرَبَةٍ"
+        },
+        {
+            "number": 6039,
+            "numberInSurah": 16,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ"
+        },
+        {
+            "number": 6040,
+            "numberInSurah": 17,
+            "ruku": 532,
+            "sajda": false,
+            "text": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ"
+        },
+        {
+            "number": 6041,
+            "numberInSurah": 18,
+            "ruku": 532,
+            "sajda": false,
+            "text": "أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ"
+        },
+        {
+            "number": 6042,
+            "numberInSurah": 19,
+            "ruku": 532,
+            "sajda": false,
+            "text": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ"
+        },
+        {
+            "number": 6043,
+            "numberInSurah": 20,
+            "ruku": 532,
+            "sajda": false,
+            "text": "عَلَيْهِمْ نَارٌۭ مُّؤْصَدَةٌۢ"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "number": 114,
+    "name": "سُورَةُ النَّاسِ",
+    "englishName": "An-Naas",
+    "englishNameTranslation": "Mankind",
+    "revelationType": "Meccan",
+    "numberOfAyahs": 6,
+    "ayahs": [
+        {
+            "number": 6231,
+            "numberInSurah": 1,
+            "ruku": 556,
+            "sajda": false,
+            "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+        },
+        {
+            "number": 6232,
+            "numberInSurah": 2,
+            "ruku": 556,
+            "sajda": false,
+            "text": "مَلِكِ ٱلنَّاسِ"
+        },
+        {
+            "number": 6233,
+            "numberInSurah": 3,
+            "ruku": 556,
+            "sajda": false,
+            "text": "إِلَٰهِ ٱلنَّاسِ"
+        },
+        {
+            "number": 6234,
+            "numberInSurah": 4,
+            "ruku": 556,
+            "sajda": false,
+            "text": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ"
+        },
+        {
+            "number": 6235,
+            "numberInSurah": 5,
+            "ruku": 556,
+            "sajda": false,
+            "text": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"
+        },
+        {
+            "number": 6236,
+            "numberInSurah": 6,
+            "ruku": 556,
+            "sajda": false,
+            "text": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+        }
+    ]
+}

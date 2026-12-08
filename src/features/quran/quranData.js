@@ -1,9 +1,10 @@
 /**
  * Quran Data Access
  * ------------------
- * Ayah text is bundled locally (src/data/quran.json, refreshed via
- * scripts/fetch-quran-text.mjs) — no network fetch, no cache, works fully
- * offline. The refresh script updates text only, preserving the bundled
+ * Ayah text is bundled locally, one file per surah (src/data/quran/NNN.json,
+ * refreshed via scripts/fetch-quran-text.mjs) — no network fetch, no cache,
+ * works fully offline. Each surah is its own lazy chunk, so opening the app
+ * or one surah loads only that surah's text, not the whole Quran. The refresh script updates text only, preserving the bundled
  * surah metadata and data shape.
  *
  * Audio is streamed live from the CDN; the full multi-reciter set is too
@@ -24,13 +25,21 @@ export const QURAN_SURAH_META = quranSurahList.map(({ number, englishName, numbe
   numberOfAyahs,
 }));
 
-let quranDataPromise;
+const SURAH_TEXT_LOADERS = import.meta.glob('../../data/quran/*.json', { import: 'default' });
+const surahTextPromises = new Map();
 
-function fetchQuranData() {
-  if (!quranDataPromise) {
-    quranDataPromise = import('@/data/quran.json').then(({ default: data }) => data);
+function loadSurahText(surahNumber) {
+  const number = Number(surahNumber);
+  if (!surahTextPromises.has(number)) {
+    const loader = SURAH_TEXT_LOADERS[`../../data/quran/${String(number).padStart(3, '0')}.json`];
+    if (!loader) return Promise.resolve(null);
+    const promise = loader().catch((error) => {
+      surahTextPromises.delete(number); // let a retry load it again
+      throw error;
+    });
+    surahTextPromises.set(number, promise);
   }
-  return quranDataPromise;
+  return surahTextPromises.get(number);
 }
 
 const AUDIO_CDN = 'https://cdn.islamic.network/quran/audio';
@@ -127,8 +136,7 @@ export async function fetchSurahList() {
  * caller via buildAudioUrl. Reads straight from the bundled offline data.
  */
 export async function fetchSurah(surahNumber, { includeBismillah = false } = {}) {
-  const quranData = await fetchQuranData();
-  const raw = quranData.surahs[surahNumber];
+  const raw = await loadSurahText(surahNumber);
   if (!raw) throw new Error(`Surah ${surahNumber} not found in bundled data`);
 
   return {

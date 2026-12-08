@@ -118,6 +118,7 @@ Deno.serve(async (req) => {
             },
             data: { naqlNumber: String(n) },
             android: { priority: "HIGH", notification: { channel_id: "naql-daily", color: "#17665F" } },
+            apns: { payload: { aps: { sound: "default" } } },
           },
         }),
       });

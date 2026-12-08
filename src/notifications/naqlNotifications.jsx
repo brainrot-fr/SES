@@ -189,7 +189,10 @@ export function initNaqlPush({ lang, onOpenNaql }) {
         perm = await PushNotifications.requestPermissions();
       }
       if (perm.receive !== 'granted' || cancelled) return;
-      await PushNotifications.createChannel({ id: 'naql-daily', name: 'Daily Naql', importance: 3, visibility: 1 });
+      // Channels are Android-only; the iOS plugin rejects createChannel.
+      if (Capacitor.getPlatform() === 'android') {
+        await PushNotifications.createChannel({ id: 'naql-daily', name: 'Daily Naql', importance: 3, visibility: 1 });
+      }
       keep(await PushNotifications.addListener('registration', async ({ value }) => {
         const { error } = await supabase.rpc('register_device_token', {
           p_token: value,

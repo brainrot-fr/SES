@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test",
+    "test": "node --test \"src/**/*.test.js\" \"supabase/**/*.test.js\"",
     "quran:audio-index": "node scripts/index-quran-audio.mjs",
     "lint": "oxlint && node scripts/check-i18n.mjs && node scripts/check-css-policy.mjs",
     "check:i18n": "node scripts/check-i18n.mjs",

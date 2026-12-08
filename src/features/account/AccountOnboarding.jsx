@@ -76,8 +76,8 @@ export default function AccountOnboarding() {
   );
   const [step, setStep] = useState(() => {
     if (
-      profile?.onboarding_gender !== "girl" &&
-      profile?.onboarding_gender !== "boy"
+      profile?.onboarding_gender !== "female" &&
+      profile?.onboarding_gender !== "male"
     ) {
       return "gender";
     }
@@ -170,8 +170,8 @@ export default function AccountOnboarding() {
                   <FieldLegend variant="label" className="account-onboarding__label">{t("accountGenderLabel")}</FieldLegend>
                   <RadioGroup value={gender} onValueChange={setGender} disabled={busy} className="account-onboarding__choices">
                     {[
-                      { value: "girl", label: t("accountSister") },
-                      { value: "boy", label: t("accountBrother") },
+                      { value: "female", label: t("accountSister") },
+                      { value: "male", label: t("accountBrother") },
                     ].map((choice) => (
                       <FieldLabel className={`account-onboarding__choice${gender === choice.value ? " account-onboarding__choice--selected" : ""}`} htmlFor={`account-gender-${choice.value}`} key={choice.value}>
                         <RadioGroupItem className="peer" id={`account-gender-${choice.value}`} value={choice.value} />

@@ -39,7 +39,7 @@ async function assertTriggerRejects(update, attempt) {
 
 await assertTriggerRejects({ onboarding_completed_at: null }, "Clearing completion");
 await assertTriggerRejects(
-  { onboarding_gender: profile.onboarding_gender === "girl" ? "boy" : "girl" },
+  { onboarding_gender: profile.onboarding_gender === "female" ? "male" : "female" },
   "Changing gender",
 );
 await assertTriggerRejects(

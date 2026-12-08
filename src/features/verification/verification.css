@@ -1,0 +1,71 @@
+/* Verification and admin review share the account onboarding Entry layout. */
+
+.verification__code {
+  margin: 0;
+  color: var(--text-large);
+  font-family: var(--font-body);
+  font-size: clamp(2.25rem, 9vw, 3rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.35em;
+  line-height: 1.2;
+  text-align: start;
+}
+
+.verification__code--compact {
+  font-size: var(--text-2xl);
+  letter-spacing: 0.25em;
+}
+
+.verification__preview {
+  display: block;
+  width: 100%;
+  max-height: min(60dvh, 28rem);
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: var(--muted);
+}
+
+.verification__notice {
+  display: grid;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-3);
+  border-inline-start: 3px solid var(--warning);
+}
+
+.verification__notice .account-onboarding__label {
+  margin: 0;
+}
+
+.verification__text-action {
+  justify-self: start;
+  padding-inline: 0;
+}
+
+.verification__text-action--danger {
+  color: var(--danger);
+}
+
+.verification__spinner {
+  width: var(--space-6);
+  height: var(--space-6);
+  color: var(--primary);
+}
+
+.admin-review {
+  display: grid;
+  gap: var(--space-4);
+  padding-block: var(--space-5) var(--space-7);
+}
+
+.admin-review__status {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  color: var(--text-small);
+}
+
+.admin-review__actions {
+  display: flex;
+  gap: var(--space-3);
+}

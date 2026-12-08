@@ -9,6 +9,7 @@ import {
 import { supabase } from "@/lib/supabaseClient";
 import { useLang } from "@/context/LanguageContext";
 import AccountOnboarding from "@/features/account/AccountOnboarding";
+import VerificationGate from "@/features/verification/VerificationGate";
 import { isAccountProfileComplete } from "@/features/account/accountProfile";
 import { AppShellSkeleton } from "@/components/layout/Page";
 import { Button } from "@/components/shadcn/button";
@@ -21,7 +22,7 @@ export { isAccountProfileComplete } from "@/features/account/accountProfile";
 
 const AccountProfileContext = createContext(null);
 const PROFILE_FIELDS =
-  "id, onboarding_gender, follower_confirmed, country_code, onboarding_completed_at";
+  "id, onboarding_gender, follower_confirmed, country_code, onboarding_completed_at, verification_status";
 
 function createProfileError(code) {
   const error = new Error(code);
@@ -153,7 +154,7 @@ export function AccountProfileProvider({
 
   const saveGender = useCallback(
     (onboardingGender) => {
-      if (onboardingGender !== "girl" && onboardingGender !== "boy") {
+      if (onboardingGender !== "female" && onboardingGender !== "male") {
         throw createProfileError("profile_gender_invalid");
       }
       return persistProfile({ onboarding_gender: onboardingGender });
@@ -186,6 +187,40 @@ export function AccountProfileProvider({
     setReloadKey((key) => key + 1);
   }, []);
 
+  // Re-reads the profile without the loading screen, for status polling.
+  const refreshProfile = useCallback(async () => {
+    if (!userId) return null;
+    const { data, error } = await supabase
+      .from("profiles")
+      .select(PROFILE_FIELDS)
+      .eq("id", userId)
+      .maybeSingle();
+    if (error) throw error;
+    if (!data) return null;
+    setProfileState((current) => current.userId === userId
+      ? { ...current, profile: data, error: null }
+      : current);
+    writeProfileCache(data);
+    return data;
+  }, [userId]);
+
+  const isApproved = profile?.verification_status === "approved";
+  const [adminState, setAdminState] = useState({ userId: null, gender: null });
+  useEffect(() => {
+    if (!userId || !isApproved) return undefined;
+    let cancelled = false;
+    supabase.rpc("am_i_admin").then(({ data, error }) => {
+      if (cancelled) return;
+      const gender = !error && (data === "female" || data === "male") ? data : null;
+      setAdminState({ userId, gender });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [userId, isApproved]);
+  const adminGender =
+    isApproved && adminState.userId === userId ? adminState.gender : null;
+
   const continueWithCachedProfile = useCallback(() => {
     const cachedProfile = profileState.userId === userId
       ? profileState.cachedProfile
@@ -212,7 +247,9 @@ export function AccountProfileProvider({
       confirmFollower,
       completeOnboarding,
       retryProfileLoad,
+      refreshProfile,
       continueWithCachedProfile,
+      adminGender,
     }),
     [
       profile,
@@ -225,7 +262,9 @@ export function AccountProfileProvider({
       confirmFollower,
       completeOnboarding,
       retryProfileLoad,
+      refreshProfile,
       continueWithCachedProfile,
+      adminGender,
     ],
   );
 
@@ -241,7 +280,7 @@ export function AccountProfileProvider({
             canContinueOffline={isAccountProfileComplete(profileState.cachedProfile)}
           />
         ) : isAccountProfileComplete(profile) ? (
-          children
+          <VerificationGate>{children}</VerificationGate>
         ) : (
           <AccountOnboarding />
         )

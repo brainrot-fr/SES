@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { destroyCloudinaryAsset, getCloudinaryAssetFromUrl } from "./cloudinary.js";
 
 test("extracts image public IDs from Cloudinary URLs", () => {
@@ -19,6 +20,16 @@ test("extracts public IDs after transformations and versions", () => {
       "ses",
     ),
     { publicId: "posts/reel", resourceType: "video" },
+  );
+});
+
+test("extracts public IDs from authenticated delivery URLs", () => {
+  assert.deepEqual(
+    getCloudinaryAssetFromUrl(
+      "https://res.cloudinary.com/ses/image/authenticated/s--signature--/v1730000000/ses-posts/female/user/post.webp",
+      "ses",
+    ),
+    { publicId: "ses-posts/female/user/post", resourceType: "image" },
   );
 });
 
@@ -48,4 +59,23 @@ test("accepts already-removed assets for safe retries", async () => {
     "posts/reel",
   );
   assert.equal(new URLSearchParams(request.options.body).get("api_key"), "key");
+  assert.equal(new URLSearchParams(request.options.body).get("type"), "authenticated");
+  assert.equal(new URLSearchParams(request.options.body).get("invalidate"), "true");
+  const form = new URLSearchParams(request.options.body);
+  const expectedSignature = createHash("sha1")
+    .update(
+      `invalidate=true&public_id=posts/reel&timestamp=${form.get("timestamp")}&type=authenticatedsecret`,
+    )
+    .digest("hex");
+  assert.equal(form.get("signature"), expectedSignature);
+});
+
+test("treats a not-found response as success even when Cloudinary uses HTTP 404", async () => {
+  await assert.doesNotReject(
+    destroyCloudinaryAsset(
+      { publicId: "posts/reel", resourceType: "video" },
+      { cloudName: "ses", apiKey: "key", apiSecret: "secret" },
+      async () => Response.json({ result: "not found" }, { status: 404 }),
+    ),
+  );
 });

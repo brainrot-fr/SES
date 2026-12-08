@@ -35,6 +35,7 @@ const loadDashboard = () => import("@/features/dashboard/Dashboard");
 const loadSocialFeed = () => import("@/features/social/SocialFeed");
 const loadReelUpload = () => import("@/features/social/ReelUpload");
 const loadPostCreate = () => import("@/features/social/PostCreate");
+const loadAdminReview = () => import("@/features/admin/AdminReview");
 
 const NaqlDashboard = lazy(loadNaqlDashboard);
 const Timeline = lazy(loadTimeline);
@@ -45,6 +46,7 @@ const Dashboard = lazy(loadDashboard);
 const SocialFeed = lazy(loadSocialFeed);
 const ReelUpload = lazy(loadReelUpload);
 const PostCreate = lazy(loadPostCreate);
+const AdminReview = lazy(loadAdminReview);
 
 const routePreloaders = {
   dashboard: loadDashboard,
@@ -55,6 +57,7 @@ const routePreloaders = {
   settings: loadSettingsDashboard,
   social: loadSocialFeed,
   reels: loadSocialFeed,
+  admin: loadAdminReview,
 };
 
 function preloadRoute(routeId) {
@@ -164,6 +167,7 @@ export default function App() {
     social: t("titleSocial"),
     reels: t("navReels"),
     settings: t("titleSettings"),
+    admin: t("adminTitle"),
   };
 
   const sidebarOpenRef = useRef(sidebarOpen);
@@ -333,6 +337,7 @@ export default function App() {
                 path="/settings"
                 element={<SettingsDashboard darkMode={darkMode} onThemeToggle={() => setDarkMode((d) => !d)} />}
               />
+              <Route path="/admin" element={<AdminReview />} />
               <Route path="*" element={<Navigate to="/dashboard" replace />} />
             </Routes>
           </Suspense>

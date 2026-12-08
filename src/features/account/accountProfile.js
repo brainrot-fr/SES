@@ -1,7 +1,7 @@
 export function isAccountProfileComplete(profile) {
   return (
-    (profile?.onboarding_gender === "girl" ||
-      profile?.onboarding_gender === "boy") &&
+    (profile?.onboarding_gender === "female" ||
+      profile?.onboarding_gender === "male") &&
     profile.follower_confirmed === true &&
     typeof profile.onboarding_completed_at === "string"
   );

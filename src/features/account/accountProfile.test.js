@@ -3,7 +3,7 @@ import test from "node:test";
 import { getDisplayName, isAccountProfileComplete } from "./accountProfile.js";
 
 const completeProfile = {
-  onboarding_gender: "girl",
+  onboarding_gender: "female",
   follower_confirmed: true,
   onboarding_completed_at: "2026-09-29T00:00:00.000Z",
 };

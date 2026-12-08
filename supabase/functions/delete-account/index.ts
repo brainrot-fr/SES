@@ -1,4 +1,5 @@
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import { createClient, type SupabaseClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import type { Database } from '../_shared/database.types.ts';
 import { destroyCloudinaryAsset, getCloudinaryAssetFromUrl } from './cloudinary.js';
 
 const corsHeaders = {
@@ -12,6 +13,7 @@ type PostMedia = {
   media_type: string | null;
   media_url: string | null;
 };
+type ServiceClient = SupabaseClient<Database>;
 
 function jsonResponse(body: Record<string, unknown>, status: number) {
   return new Response(JSON.stringify(body), {
@@ -20,7 +22,7 @@ function jsonResponse(body: Record<string, unknown>, status: number) {
   });
 }
 
-async function getUserPosts(supabase: ReturnType<typeof createClient>, userId: string): Promise<PostMedia[]> {
+async function getUserPosts(supabase: ServiceClient, userId: string): Promise<PostMedia[]> {
   const posts: PostMedia[] = [];
   const pageSize = 500;
 
@@ -76,7 +78,7 @@ Deno.serve(async (request) => {
     return jsonResponse({ error: 'Account deletion is not configured' }, 500);
   }
 
-  const supabase = createClient(supabaseUrl, serviceRoleKey, {
+  const supabase = createClient<Database>(supabaseUrl, serviceRoleKey, {
     auth: { autoRefreshToken: false, persistSession: false },
   });
   const { data: { user }, error: userError } = await supabase.auth.getUser(token);
@@ -115,7 +117,7 @@ Deno.serve(async (request) => {
     );
     const deletionError = deletionResults.find((result) => result.status === 'rejected');
     if (deletionError?.status === 'rejected') {
-      console.error('[delete-account] failed to remove user media', deletionError.reason);
+      console.error('[delete-account] failed to remove user media');
       return jsonResponse({ error: 'Could not remove account media' }, 502);
     }
   }

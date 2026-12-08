@@ -9,6 +9,8 @@ import { useEffect, useRef, useState } from "react";
 import { Browser } from "@capacitor/browser";
 import { useLang } from "@/context/LanguageContext";
 import { useAuth } from "@/context/AuthContext";
+import { useNavigate } from "react-router-dom";
+import { useAccountProfile } from "@/features/account/AccountProfileProvider";
 import AppIcon from "@/components/icons/AppIcon";
 import { Button } from "@/components/shadcn/button";
 import { Field, FieldDescription, FieldError, FieldLabel } from "@/components/shadcn/field";
@@ -51,6 +53,8 @@ function getSavedReminderSlotsPerDay() {
 export default function SettingsDashboard({ darkMode, onThemeToggle }) {
   const { t, lang, chooseLang } = useLang();
   const { user, isAnonymous, ready, signOut, deleteAccount } = useAuth();
+  const { adminGender } = useAccountProfile();
+  const navigate = useNavigate();
 
   const [deleteDialogOpen, setDeleteDialogOpen] = useState(false);
   const [deleteConfirmation, setDeleteConfirmation] = useState("");
@@ -370,6 +374,16 @@ export default function SettingsDashboard({ darkMode, onThemeToggle }) {
                 ? <span className="settings-dashboard__muted">{t("settingsAnonymousDesc")}</span>
                 : <span className="settings-dashboard__email">{user?.email}</span>}</ItemContent></Item>
               <ItemSeparator />
+              {adminGender && (
+                <>
+                  <Item asChild role="listitem" className="settings-dashboard__row settings-dashboard__row-action">
+                    <button type="button" onClick={() => navigate("/admin")}>
+                      <ItemContent>{t("settingsAdminReview")}</ItemContent>
+                    </button>
+                  </Item>
+                  <ItemSeparator />
+                </>
+              )}
               <Item asChild role="listitem" className="settings-dashboard__row settings-dashboard__row-action">
                 <button type="button" onClick={handleSignOut} disabled={accountBusy}>
                   <ItemContent>{t("settingsLogout")}</ItemContent>

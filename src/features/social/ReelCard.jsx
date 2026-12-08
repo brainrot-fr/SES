@@ -8,7 +8,8 @@ import { getReelPosterUrl, REEL_TAGS, splitCaption } from "@/features/social/ree
 import { Badge } from "@/components/shadcn/badge";
 import { Button } from "@/components/shadcn/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/shadcn/avatar";
-import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload";
+import { useMediaUrl } from "@/lib/useMediaUrl";
+import { isAuthenticatedCloudinaryUrl } from "@/lib/cloudinaryUpload";
 
 export { getReelPosterUrl, splitCaption };
 
@@ -58,14 +59,24 @@ export default function ReelCard({
   const viewRecorded = useRef(false);
   const [playing, setPlaying] = useState(false);
   const [likeBurst, setLikeBurst] = useState(0);
-  const posterUrl = getReelPosterUrl(post);
-  const ambientUrl = getReelPosterUrl(post, 32, true);
+  const isPrivateMedia = isAuthenticatedCloudinaryUrl(post.media_url);
+  const videoSrc = useMediaUrl(post.media_url, { kind: "post", id: post.id, variant: "video" });
+  const signedPosterUrl = useMediaUrl(
+    isPrivateMedia ? post.media_url : null,
+    { kind: "post", id: post.id, variant: "video_poster" },
+  );
+  const posterUrl = isPrivateMedia ? signedPosterUrl : getReelPosterUrl(post);
+  const ambientUrl = isPrivateMedia ? signedPosterUrl : getReelPosterUrl(post, 32, true);
   const { caption, hashtags } = splitCaption(post.body || "");
   const reelTopics = Array.isArray(post.topics)
     ? post.topics
     : hashtags.map((tag) => tag.slice(1));
   const authorName = post.author_display_name || t("socialUnknownAuthor");
-  const authorAvatar = post.author_avatar_url || (post.author_id === user?.id ? user.user_metadata?.avatar_url : null);
+  const authorAvatar = useMediaUrl(
+    post.author_avatar_url || (post.author_id === user?.id ? user.user_metadata?.avatar_url : null),
+    post.author_id ? { kind: "avatar", userId: post.author_id, variant: "avatar" } : null,
+    "c_fill,w_256,h_256,f_auto,q_auto",
+  );
   const date = new Intl.DateTimeFormat(lang === "ur" ? "ur" : "en", {
     dateStyle: "medium",
   }).format(new Date(post.created_at));
@@ -193,7 +204,7 @@ export default function ReelCard({
           <video
             ref={videoRef}
             className="social-reel__video"
-            src={post.media_url}
+            src={videoSrc || undefined}
             poster={isActive || isNext ? posterUrl || undefined : undefined}
             playsInline
             muted={muted}
@@ -229,7 +240,7 @@ export default function ReelCard({
         <div className="social-reel__caption">
           <div className="social-reel__author">
             <Avatar size="lg" className="border border-white/70 bg-primary text-foreground">
-              <AvatarImage src={cloudinaryImageUrl(authorAvatar, "c_fill,w_256,h_256,f_auto,q_auto") || undefined} alt="" />
+              <AvatarImage src={authorAvatar || undefined} alt="" />
               <AvatarFallback>{authorName.slice(0, 1).toUpperCase()}</AvatarFallback>
             </Avatar>
             <span className="social-reel__author-copy">

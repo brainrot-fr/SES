@@ -11,14 +11,19 @@ import {
   AlertDialogFooter, AlertDialogHeader, AlertDialogTitle,
 } from "@/components/shadcn/alert-dialog";
 import { friendlyError } from "@/lib/supabaseClient.js";
-import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload";
+import { useMediaUrl } from "@/lib/useMediaUrl";
 import { createComment, deletePostComment, fetchComments } from "@/features/social/postsApi";
 
 function CommentBranch({ comment, children, depth, userId, onReply, onDelete, t }) {
+  const avatarSrc = useMediaUrl(
+    comment.author_avatar_url,
+    comment.author_id ? { kind: "avatar", userId: comment.author_id, variant: "avatar" } : null,
+    "c_fill,w_96,h_96,f_auto,q_auto",
+  );
   return (
     <article className="social-comment" style={{ "--comment-depth": Math.min(depth, 4) }}>
       <Avatar className="social-comment__avatar">
-        <AvatarImage src={cloudinaryImageUrl(comment.author_avatar_url, "c_fill,w_96,h_96,f_auto,q_auto") || undefined} alt="" />
+        <AvatarImage src={avatarSrc || undefined} alt="" />
         <AvatarFallback>{comment.author_display_name.slice(0, 1).toUpperCase()}</AvatarFallback>
       </Avatar>
       <div className="social-comment__content">

@@ -31,7 +31,7 @@ import {
 import { MediaValidationError, uploadPostMedia, validateMediaFile } from "@/lib/cloudinaryUpload";
 import { friendlyError } from "@/lib/supabaseClient.js";
 import { supabase } from "@/lib/supabaseClient.js";
-import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload.js";
+import { useMediaUrl } from "@/lib/useMediaUrl";
 import { fetchBlockedUsers, unblockUser, updateSocialProfile } from "@/features/social/postsApi";
 import { getDisplayName } from "@/features/auth/authSession";
 import "@/features/settings/settingsdashboard.css";
@@ -68,6 +68,11 @@ export default function SettingsDashboard({ darkMode, onThemeToggle }) {
   const [avatarFile, setAvatarFile] = useState(null);
   const [avatarPreview, setAvatarPreview] = useState("");
   const [avatarUrl, setAvatarUrl] = useState("");
+  const savedAvatarSrc = useMediaUrl(
+    avatarUrl,
+    user?.id ? { kind: "avatar", userId: user.id, variant: "avatar" } : null,
+    "c_fill,w_256,h_256,f_auto,q_auto",
+  );
   const [removeAvatar, setRemoveAvatar] = useState(false);
   const [reminderSlotsPerDay, setReminderSlotsPerDay] = useState(getSavedReminderSlotsPerDay);
   const [reminderBusy, setReminderBusy] = useState(false);
@@ -300,7 +305,7 @@ export default function SettingsDashboard({ darkMode, onThemeToggle }) {
             >
               <Avatar className="size-24">
                 <AvatarImage
-                  src={avatarPreview || (!removeAvatar ? cloudinaryImageUrl(avatarUrl, "c_fill,w_256,h_256,f_auto,q_auto") : "") || undefined}
+                  src={avatarPreview || (!removeAvatar ? savedAvatarSrc : "") || undefined}
                   alt=""
                 />
                 <AvatarFallback>{displayName.trim().slice(0, 1).toUpperCase()}</AvatarFallback>

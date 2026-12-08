@@ -31,7 +31,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/shadcn/pop
 import Split from "@/components/layout/Split";
 import { ImagePlus, Plus } from "lucide-react";
 import { friendlyError } from "@/lib/supabaseClient.js";
-import { cloudinaryImageUrl } from "@/lib/cloudinaryUpload";
+import { useMediaUrl } from "@/lib/useMediaUrl";
 import "@/features/social/feed.css";
 import "@/features/social/reels.css";
 
@@ -82,6 +82,11 @@ export default function SocialFeed({ mode = "posts" }) {
   const tRef = useRef(t);
   tRef.current = t;
   const { user } = useAuth();
+  const userAvatar = useMediaUrl(
+    user?.user_metadata?.avatar_url,
+    user?.id ? { kind: "avatar", userId: user.id, variant: "avatar" } : null,
+    "c_fill,w_96,h_96,f_auto,q_auto",
+  );
   const location = useLocation();
   const navigate = useNavigate();
   const isReels = mode === "reels";
@@ -373,7 +378,7 @@ export default function SocialFeed({ mode = "posts" }) {
         <main className="min-w-0 w-full lg:max-w-[var(--measure-feed)]">
         <Card className="mb-3 flex-row items-center gap-3 rounded-xl border p-3 shadow-sm">
           <Avatar>
-            <AvatarImage src={cloudinaryImageUrl(user?.user_metadata?.avatar_url, "c_fill,w_96,h_96,f_auto,q_auto") || undefined} alt="" />
+            <AvatarImage src={userAvatar || undefined} alt="" />
             <AvatarFallback>{(getDisplayName(user) || "?").slice(0, 1).toUpperCase()}</AvatarFallback>
           </Avatar>
           <Button asChild variant="secondary" className="h-11 flex-1 justify-start rounded-full text-muted-foreground">

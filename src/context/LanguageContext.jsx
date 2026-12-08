@@ -16,7 +16,7 @@ const Ctx = createContext(null);
 
 function readSavedLanguage() {
   try {
-    const saved = localStorage.getItem('ses-lang-v2');
+    const saved = localStorage.getItem('musaddiqeen-lang-v2');
     return saved === 'en' || saved === 'ur' ? saved : null;
   } catch (error) {
     console.warn('[language] could not read saved language', error);
@@ -42,7 +42,7 @@ export function LanguageProvider({ children }) {
   const chooseLang = useCallback((l) => {
     if (l !== 'en' && l !== 'ur') return;
     try {
-      localStorage.setItem('ses-lang-v2', l);
+      localStorage.setItem('musaddiqeen-lang-v2', l);
     } catch (error) {
       console.warn('[language] could not persist selected language', error);
     }
@@ -51,7 +51,7 @@ export function LanguageProvider({ children }) {
 
   const resetLang = useCallback(() => {
     try {
-      localStorage.removeItem('ses-lang-v2');
+      localStorage.removeItem('musaddiqeen-lang-v2');
     } catch (error) {
       console.warn('[language] could not clear saved language', error);
     }

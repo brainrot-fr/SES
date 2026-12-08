@@ -17,11 +17,11 @@ import "@/features/quran/quran.css";
 
 const TOTAL_SURAHS = 114;
 const NO_SEPARATE_BISMILLAH = [1, 9];
-const STORAGE_KEY = "ses-current-surah";
-const CURRENT_AYAH_KEY = "ses-current-ayah";
-const VIEW_MODE_KEY = "ses-quran-view-mode";
-const TRANSLATION_KEY = "ses-show-translation";
-const FONT_SCALE_KEY = "ses-quran-font-scale";
+const STORAGE_KEY = "musaddiqeen-current-surah";
+const CURRENT_AYAH_KEY = "musaddiqeen-current-ayah";
+const VIEW_MODE_KEY = "musaddiqeen-quran-view-mode";
+const TRANSLATION_KEY = "musaddiqeen-show-translation";
+const FONT_SCALE_KEY = "musaddiqeen-quran-font-scale";
 const AYAH_BATCH_SIZE = 40;
 const MIN_FONT_SCALE = 0.8;
 const MAX_FONT_SCALE = 1.6;

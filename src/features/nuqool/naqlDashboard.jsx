@@ -25,7 +25,7 @@ import Split from '@/components/layout/Split.jsx';
 import RowList from '@/components/layout/RowList.jsx';
 
 const TOTAL = nuqoolData.length;
-const STORAGE_KEY = 'ses-current-naql';
+const STORAGE_KEY = 'musaddiqeen-current-naql';
 
 export default function NaqlDashboard({ initialNaql = null }) {
   const { t } = useLang();

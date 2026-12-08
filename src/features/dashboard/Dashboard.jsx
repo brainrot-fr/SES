@@ -89,12 +89,12 @@ export default function Dashboard() {
   const welcome = username
     ? t("dashboardWelcomeNamed").replace("{username}", username)
     : t("dashboardWelcome");
-  const currentSurah = getStoredProgress("ses-current-surah", QURAN_SURAH_COUNT);
-  const currentNaql = getStoredProgress("ses-current-naql", NAQL_COUNT);
-  const hasQuranProgress = hasStoredProgress("ses-current-surah");
-  const hasNaqlProgress = hasStoredProgress("ses-current-naql");
+  const currentSurah = getStoredProgress("musaddiqeen-current-surah", QURAN_SURAH_COUNT);
+  const currentNaql = getStoredProgress("musaddiqeen-current-naql", NAQL_COUNT);
+  const hasQuranProgress = hasStoredProgress("musaddiqeen-current-surah");
+  const hasNaqlProgress = hasStoredProgress("musaddiqeen-current-naql");
   const currentSurahMeta = QURAN_SURAH_META[currentSurah - 1];
-  const currentAyah = getStoredProgress("ses-current-ayah", currentSurahMeta?.numberOfAyahs ?? 286);
+  const currentAyah = getStoredProgress("musaddiqeen-current-ayah", currentSurahMeta?.numberOfAyahs ?? 286);
   const currentSurahName = currentSurahMeta?.englishName ?? t("navQuran");
 
   return (

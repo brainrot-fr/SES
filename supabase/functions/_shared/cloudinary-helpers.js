@@ -5,7 +5,7 @@ export function getCloudinaryUploadPreset(resourceType, gender) {
   if (!RESOURCE_TYPES.has(resourceType) || !GENDERS.has(gender)) {
     throw new TypeError("Unsupported Cloudinary upload type or gender.");
   }
-  return `ses_${resourceType}_${gender}`;
+  return `musaddiqeen_${resourceType}_${gender}`;
 }
 
 export function getCloudinaryUploadFolder(gender, userId) {
@@ -20,7 +20,7 @@ export function getCloudinaryUploadFolder(gender, userId) {
   ) {
     throw new TypeError("Invalid Cloudinary upload folder.");
   }
-  return `ses-posts/${gender}/${userId}`;
+  return `musaddiqeen-posts/${gender}/${userId}`;
 }
 
 export function isCloudinaryPublicIdInUserFolder(publicId, gender, userId) {

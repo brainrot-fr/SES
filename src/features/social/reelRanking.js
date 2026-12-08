@@ -15,7 +15,7 @@ export const REEL_TAGS = [
 ];
 
 const TAG_TOPICS = new Map(REEL_TAGS.map(({ topic, slug }) => [slug.toLowerCase(), topic]));
-export const REEL_PREFERENCES_KEY = "ses-reel-topics-v1";
+export const REEL_PREFERENCES_KEY = "musaddiqeen-reel-topics-v1";
 
 export function hasMoreForPage(rowCount, pageSize) {
   return rowCount === pageSize;

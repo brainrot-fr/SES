@@ -1,7 +1,7 @@
 // AlAdhan's conversion is Saudi-based; only the four specified countries use
 // the preceding Gregorian date to display one Hijri day behind Saudi Arabia.
 const HIJRI_API_BASE = "https://api.aladhan.com/v1/gToH";
-const HIJRI_CACHE_PREFIX = "ses-hijri-date-v1";
+const HIJRI_CACHE_PREFIX = "musaddiqeen-hijri-date-v1";
 const BEHIND_SAUDI_COUNTRIES = new Set(["IN", "PK", "BD", "AF"]);
 const HIJRI_MONTH_NAMES = {
   en: [

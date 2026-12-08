@@ -6,10 +6,19 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#F7F4E9" />
-    <title>SES</title>
+    <title>Musaddiqeen</title>
     <script>
     try {
-      const savedTheme = localStorage.getItem('ses-theme-v2');
+      // One-time move of settings saved under the app's old "ses-" prefix.
+      for (const oldKey of Object.keys(localStorage)) {
+        if (!oldKey.startsWith('ses-')) continue;
+        const newKey = 'musaddiqeen-' + oldKey.slice(4);
+        if (localStorage.getItem(newKey) === null) localStorage.setItem(newKey, localStorage.getItem(oldKey));
+        localStorage.removeItem(oldKey);
+      }
+    } catch {}
+    try {
+      const savedTheme = localStorage.getItem('musaddiqeen-theme-v2');
       const prefersDark = savedTheme === 'dark' ||
         (savedTheme === null && window.matchMedia('(prefers-color-scheme: dark)').matches);
       document.documentElement.dataset.theme = prefersDark ? 'dark' : 'light';

@@ -12,7 +12,7 @@ export default function DesktopNav({ items, activePage, onNavigate, onPreload, l
         onFocus={() => onPreload("dashboard")}
       >
         <AppIcon name="home" size={28} className="desktop-nav__brand-mark" />
-        <span className="desktop-nav__brand-name">SES</span>
+        <span className="desktop-nav__brand-name">Musaddiqeen</span>
       </button>
       <div className="desktop-nav__items">
         {items.map((item) => (

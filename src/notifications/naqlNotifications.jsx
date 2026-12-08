@@ -18,9 +18,9 @@ import { slotsForNaqlReminders } from '../../supabase/functions/_shared/naqlSlot
 
 const NEXT_NOTIF_ID = 500001; // fixed id — only ever one of these pending
 const TEST_NOTIF_ID = 1;
-const LEGACY_CLEANUP_KEY = 'ses-notif-legacy-cleanup-v2';
-const PUSH_TOKEN_KEY = 'ses-push-token';
-const REMINDER_SLOTS_KEY = 'ses-naql-slots-per-day';
+const LEGACY_CLEANUP_KEY = 'musaddiqeen-notif-legacy-cleanup-v2';
+const PUSH_TOKEN_KEY = 'musaddiqeen-push-token';
+const REMINDER_SLOTS_KEY = 'musaddiqeen-naql-slots-per-day';
 
 const PREVIEW_LENGTH = 100;
 const FULL_LENGTH = 800;

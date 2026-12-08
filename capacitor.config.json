@@ -1,6 +1,6 @@
 {
-  "appId": "app.vercel.sesmvp",
-  "appName": "ses",
+  "appId": "org.musaddiqeen",
+  "appName": "Musaddiqeen",
   "webDir": "dist",
   "server": { "androidScheme": "https" },
   "plugins": {

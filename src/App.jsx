@@ -1,6 +1,6 @@
 /**
  * App.jsx
- * Main application shell for the SES PWA.
+ * Main application shell for the Musaddiqeen PWA.
  */
 
 import { lazy, Suspense, useState, useEffect, useRef, useCallback } from "react";
@@ -74,7 +74,7 @@ function preloadPath(pathname) {
 function getInitialDarkMode() {
   const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false;
   try {
-    const savedTheme = localStorage.getItem("ses-theme-v2");
+    const savedTheme = localStorage.getItem("musaddiqeen-theme-v2");
     return savedTheme === "dark" || (savedTheme === null && prefersDark);
   } catch {
     return prefersDark;
@@ -196,7 +196,7 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement;
     root.dataset.theme = darkMode ? "dark" : "light";
-    localStorage.setItem("ses-theme-v2", darkMode ? "dark" : "light");
+    localStorage.setItem("musaddiqeen-theme-v2", darkMode ? "dark" : "light");
     const themeColor = getComputedStyle(root).getPropertyValue("--bg").trim();
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColor);
     const themeChanged = previousDarkModeRef.current !== darkMode;
